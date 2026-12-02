@@ -1,0 +1,8 @@
+control,valor,estado
+filas_panel_anual,202,INFORMACION
+primer_anio_panel,1825,INFORMACION
+ultimo_anio_panel,2026,INFORMACION
+anios_duplicados,0,CORRECTO
+filas_documentos,11,INFORMACION
+filas_oraciones,14613,INFORMACION
+documentos_que_requieren_ocr,0,REVISAR

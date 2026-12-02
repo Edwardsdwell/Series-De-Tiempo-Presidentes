@@ -1,0 +1,1383 @@
+{
+  "titulo": "Gobiernos y autoridades políticas de Bolivia: independencia a inicio de Narciso Campero (1825–enero 1880)",
+  "fecha_corte": "1880-01-19",
+  "criterios": {
+    "periodo": "1825-08-06 a 1880-01-19; se incluye Campero desde su inicio, y su mandato completo se conserva como dato de tenure.",
+    "granularidad": "Una entrada por mandato o autoridad interina/delegada/junta, conservando tramos concurrentes cuando las fuentes así los registran.",
+    "instabilidad_escala": "1 estable a 5 muy inestable; evaluación cualitativa de continuidad, conflicto, golpe, guerra y control territorial; no es índice estadístico.",
+    "datos_no_verificados": "Cuando profesión, origen regional o fecha no está firmemente respaldada, se indica en el propio campo o etiqueta; evitar inferir.",
+    "fecha": "ISO 8601 YYYY-MM-DD.",
+    "limitacion": "La investigación se apoya en cronologías institucionales y bibliografía pública consultada; no es prosopografía exhaustiva ni verificación documental de cada dato biográfico."
+  },
+  "fuentes": {
+    "S1": {
+      "titulo": "Informe Presidentes de Bolivia, 1825–2026 (archivo aportado por el usuario)",
+      "tipo": "Documento de referencia subido en la conversación",
+      "nota": "Tablas cronológicas para mandatos, fechas, accesos y salidas. Se usó como punto de partida, no como fuente independiente verificada."
+    },
+    "S2": {
+      "titulo": "Historia de Bolivia en su Bicentenario (Ministerio de Culturas, Consejo Nacional del Bicentenario, 2025)",
+      "url": "https://www.turismoyculturas.gob.bo/wp-content/uploads/2025/08/Historia-de-Bolivia-en-su-Bicentenario.pdf",
+      "tipo": "Libro histórico institucional, con múltiples autores",
+      "nota": "Ver especialmente capítulos sobre construcción republicana, gobiernos caudillistas, Belzu, Melgarejo, tierras comunitarias, Daza, guerra, Campero. Fuente institucional; interpretaciones y citas internas identificadas por autores."
+    },
+    "S3": {
+      "titulo": "Víctor Yáñez Cortés, “Gobiernos y presidentes de Bolivia, en números”, Anuario de Estudios Bolivianos, Archivísticos y Bibliográficos, ABNB, 2022, vol. I, n.º 29, pp. 169–183",
+      "url": "https://www.archivoybibliotecanacionales.org.bo/images/Contenido/Publicaciones/Anuarios/2022.pdf",
+      "tipo": "Archivo y Biblioteca Nacionales de Bolivia / Fundación Cultural del Banco Central",
+      "nota": "Cronología, períodos, interinatos y estadísticas de mandatarios; los cuadros presentan inconsistencias menores de fechas y nomenclatura."
+    },
+    "S4": {
+      "titulo": "La Patria Bolivia, “Presidentes de Bolivia” (8 nov. 2020)",
+      "url": "https://lapatria.bo/enfoque-nacional/gestion/presidentes-de-bolivia/",
+      "tipo": "Compilación periodística",
+      "nota": "Incluye datos biográficos de lugar de nacimiento, profesión y fechas para los primeros mandatarios; sirve de apoyo secundario, no de autoridad final."
+    },
+    "S5": {
+      "titulo": "Lupe Cajías e Iván Omar Velásquez-Castellanos (coords.), Un amor desenfrenado por la libertad: Antología de la historia política de Bolivia (1825–2020), Tomo I (1825–1952), Konrad Adenauer Stiftung, 2021",
+      "url": "https://www.kas.de/documents/288373/288422/Antolog%C3%ADa%2BPol%C3%ADtica%2Bde%2Bla%2BHistoria%2Bde%2BBolivia%2B%281825-2020%29%2BTomo%2BI.pdf/abaa361a-984b-38c6-2351-0238ec012331?t=1691662606473&version=1.1",
+      "tipo": "Antología política / publicación académica institucional",
+      "nota": "Constituciones y procesos políticos, periodización y contexto. Los textos son capítulos de autores distintos."
+    },
+    "S6": {
+      "titulo": "Instituto Nacional de Estadística (INE), “Aspectos Históricos”",
+      "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+      "tipo": "Sitio oficial del Estado",
+      "nota": "Contexto de crisis 1828–29, Santa Cruz y Confederación, Ingavi, período Velasco y gobiernos 1841–1861."
+    }
+  },
+  "mandatos": [
+    {
+      "id": 1,
+      "mandatario": "José Mariano Serrano (autoridad interina)",
+      "etapa_institucional": "Fundacional / civil de transición",
+      "fecha_inicio": "1825-08-06",
+      "fecha_fin": "1825-08-11",
+      "profesion_origen": "Jurista; dirigente del Congreso y autoridad civil",
+      "region_origen": "Chuquisaca, Bolivia (origen indicado en biografías; requiere confirmación adicional)",
+      "via_acceso": "Autoridad civil de la Asamblea/administración provisional durante transición de independencia",
+      "via_salida": "Entrega del mando al arribo de Antonio José de Sucre/Bolívar (según cronologías; día de transición puede variar)",
+      "partido_o_faccion": "Independiente; autoridad congresal",
+      "tendencia_oficialismo": "Fundacional / civil de transición",
+      "modelo_economico": "Economía poscolonial; fiscalidad y administración heredadas, sin programa económico independiente documentado",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Continuidad administrativa inicial y convocatoria/organización de la nueva autoridad republicana; no atribuir obras materiales específicas sin evidencia",
+      "controversias_repercusiones": "Estado recién creado; administración transitoria; su breve mandato y cronología varían entre listados",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Asamblea General",
+          "Ejército libertador",
+          "autoridades locales"
+        ],
+        "tendencias": [
+          "Republicanismo fundacional",
+          "Independencia y organización estatal"
+        ],
+        "analisis": "Autoridad de transición, no un mandato presidencial consolidado. Debe diferenciarse de Bolívar y Sucre."
+      },
+      "etiquetas_evento": [
+        "transición fundacional",
+        "interinato"
+      ],
+      "fuentes": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 2,
+      "mandatario": "Antonio José de Sucre (autoridad interina, transición)",
+      "etapa_institucional": "Fundacional / militar libertador",
+      "fecha_inicio": "1825-08-11",
+      "fecha_fin": "1825-08-12",
+      "profesion_origen": "Militar; general de independencia",
+      "region_origen": "Cumaná, Venezuela",
+      "via_acceso": "Mando militar/provisional en la transición",
+      "via_salida": "Entrega del mando a Bolívar",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Fundacional / militar libertador",
+      "modelo_economico": "Economía de posguerra; sin agenda presidencial propia documentada en el día de interinato",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Continuidad del mando en transición; no atribuir proyectos de su posterior presidencia a este día",
+      "controversias_repercusiones": "Periodo de autoridad de un día, que algunas listas incorporan y otras no",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Asamblea General",
+          "Ejército"
+        ],
+        "tendencias": [
+          "Fundacional",
+          "militar"
+        ],
+        "analisis": "Interinato de transición brevísimo, contabilizado separadamente en el dataset."
+      },
+      "etiquetas_evento": [
+        "transición",
+        "interinato"
+      ],
+      "fuentes": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 3,
+      "mandatario": "Simón Bolívar",
+      "etapa_institucional": "Fundacional / liberal republicano temprano",
+      "fecha_inicio": "1825-08-12",
+      "fecha_fin": "1825-12-29",
+      "profesion_origen": "Militar y político",
+      "region_origen": "Caracas, Venezuela",
+      "via_acceso": "Designado/elegido por la Asamblea General; autoridad libertadora y primer presidente del nuevo Estado",
+      "via_salida": "Renunció y entregó el mando a Sucre",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Fundacional / liberal republicano temprano",
+      "modelo_economico": "Consolidación estatal posguerra; propuestas de centralización política y fiscal, sin desarrollo económico sostenido",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Organización inicial de la República; proyecto constitucional; establecimiento de la estructura estatal",
+      "controversias_repercusiones": "Breve mandato; controversia sobre centralismo y presidencia vitalicia de la Constitución propuesta; tensión entre proyecto bolivariano y autonomía política boliviana",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Asamblea General",
+          "Antonio José de Sucre",
+          "élites regionales"
+        ],
+        "tendencias": [
+          "Fundacional",
+          "republicanismo centralista",
+          "constitucionalismo"
+        ],
+        "analisis": "Mandato de 139 días según la cronología del documento de referencia."
+      },
+      "etiquetas_evento": [
+        "constitución de 1826",
+        "fundación republicana"
+      ],
+      "fuentes": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "id": 4,
+      "mandatario": "Antonio José de Sucre",
+      "etapa_institucional": "Fundacional / constitucionalismo republicano",
+      "fecha_inicio": "1825-12-29",
+      "fecha_fin": "1828-04-18",
+      "profesion_origen": "Militar y estadista",
+      "region_origen": "Cumaná, Venezuela",
+      "via_acceso": "Asumió tras Bolívar; el Congreso Constituyente lo ratificó/elegió en 1826",
+      "via_salida": "Delegó el mando el 18 de abril de 1828 y renunció formalmente el 2 de agosto de 1828; salió por crisis militar-política",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Fundacional / constitucionalismo republicano",
+      "modelo_economico": "Reorganización fiscal, legal e institucional; Estado central y promoción de codificación",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Constitución de 1826; codificación civil, penal, mercantil, minería y procedimientos; organización administrativa y fortalecimiento del Estado",
+      "controversias_repercusiones": "Invasión peruana y presión de Gamarra; rebelión militar en Chuquisaca; atentado de 1828 y crisis política que lo forzó a abandonar el país",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José María Pérez de Urdininea",
+          "José Miguel de Velasco",
+          "facciones militares",
+          "presión peruana de Gamarra"
+        ],
+        "tendencias": [
+          "Constitucionalismo",
+          "centralización estatal",
+          "militarismo"
+        ],
+        "analisis": "Reformas institucionales importantes; la retirada de Sucre abrió una crisis de soberanía y sucesión."
+      },
+      "etiquetas_evento": [
+        "constitución 1826",
+        "codificación",
+        "crisis 1828"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "id": 5,
+      "mandatario": "José María Pérez de Urdininea (interino)",
+      "etapa_institucional": "Interinato constitucional en crisis",
+      "fecha_inicio": "1828-04-18",
+      "fecha_fin": "1828-08-02",
+      "profesion_origen": "Militar",
+      "region_origen": "Luribay, La Paz, Bolivia",
+      "via_acceso": "Presidente del Consejo de Ministros; recibió mando delegado por Sucre",
+      "via_salida": "Terminó el interinato al cambiar la autoridad; contexto de invasión y crisis",
+      "partido_o_faccion": "Militar / independiente",
+      "tendencia_oficialismo": "Interinato constitucional en crisis",
+      "modelo_economico": "Administración de emergencia, recaudación y defensa; sin programa estructural acreditado",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Sostuvo la administración durante la crisis y la presencia/invasión peruana",
+      "controversias_repercusiones": "Presión militar de Gamarra; enfrentamientos de facciones; transición política cuestionada",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Miguel de Velasco",
+          "Andrés de Santa Cruz",
+          "Agustín Gamarra"
+        ],
+        "tendencias": [
+          "militarismo",
+          "interinato",
+          "crisis soberana"
+        ],
+        "analisis": "Gobierno provisional de 106 días, en el marco de la crisis 1828."
+      },
+      "etiquetas_evento": [
+        "crisis 1828",
+        "interinato"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 6,
+      "mandatario": "José Miguel de Velasco (1.º período)",
+      "etapa_institucional": "Caudillismo militar / restauración",
+      "fecha_inicio": "1828-08-02",
+      "fecha_fin": "1828-12-18",
+      "profesion_origen": "Militar",
+      "region_origen": "San Pablo de Guarayos, Santa Cruz, Bolivia",
+      "via_acceso": "Presidió el Consejo de Ministros; Congreso lo eligió el 12 de agosto de 1828",
+      "via_salida": "Sustituido por José Ramón de Loayza en medio de la crisis; cronología del cambio es disputada en algunas fuentes",
+      "partido_o_faccion": "Militar; facción anti-Sucre / anti-crucista según momento",
+      "tendencia_oficialismo": "Caudillismo militar / restauración",
+      "modelo_economico": "Defensa de soberanía; política fiscal y comercio no bien documentada para el corto tramo",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Reordenamiento político provisional; no se atribuyen obras materiales",
+      "controversias_repercusiones": "Crisis con Perú, división militar, revocación de la elección de Santa Cruz y disputas de legitimidad",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Ramón de Loayza",
+          "Pedro Blanco Soto",
+          "Andrés de Santa Cruz",
+          "Agustín Gamarra"
+        ],
+        "tendencias": [
+          "caudillismo",
+          "facciones militares"
+        ],
+        "analisis": "Primer período de Velasco; su cronología se solapa en registros con interinatos."
+      },
+      "etiquetas_evento": [
+        "crisis 1828",
+        "provisional"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 7,
+      "mandatario": "José Ramón de Loayza (interino)",
+      "etapa_institucional": "Interinato / faccionalismo militar",
+      "fecha_inicio": "1828-12-18",
+      "fecha_fin": "1828-12-26",
+      "profesion_origen": "Militar/autoridad de asamblea (perfil profesional no uniformemente descrito)",
+      "region_origen": "Bolivia (lugar de nacimiento no verificado en fuentes revisadas)",
+      "via_acceso": "Designación por Asamblea en transición",
+      "via_salida": "Entregó el mando a Pedro Blanco Soto",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Interinato / faccionalismo militar",
+      "modelo_economico": "Administración provisional; sin política económica comprobable",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Transición de mando de días",
+      "controversias_repercusiones": "Su autoridad ocurrió dentro de la crisis de sucesión y la intervención peruana; fechas de listado varían",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Pedro Blanco Soto",
+          "José Miguel de Velasco",
+          "facciones congresales"
+        ],
+        "tendencias": [
+          "interinato",
+          "crisis de sucesión"
+        ],
+        "analisis": "La Patria y ABNB registran este interinato, aunque algunas listas generales lo omiten."
+      },
+      "etiquetas_evento": [
+        "interinato breve"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 8,
+      "mandatario": "Pedro Blanco Soto",
+      "etapa_institucional": "Caudillismo militar / provisional",
+      "fecha_inicio": "1828-12-26",
+      "fecha_fin": "1829-01-01",
+      "profesion_origen": "Militar",
+      "region_origen": "Cochabamba, Bolivia",
+      "via_acceso": "Provisional; recibió mando de Loayza",
+      "via_salida": "Asesinado en el cargo en Sucre, 1 de enero de 1829",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Caudillismo militar / provisional",
+      "modelo_economico": "Sin programa económico identificable; disputas de soberanía y política exterior",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Mandato demasiado breve para una agenda de gestión",
+      "controversias_repercusiones": "Asesinato a los pocos días; se lo vinculó con una posición favorable a la influencia peruana, hecho que debe contextualizarse como disputa política de época",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Miguel de Velasco",
+          "seguidores de Santa Cruz",
+          "facción vinculada a Gamarra"
+        ],
+        "tendencias": [
+          "crisis de sucesión",
+          "facción militar",
+          "influencia peruana"
+        ],
+        "analisis": "Uno de los gobiernos más breves; el asesinato desencadenó retorno a la elección original de Santa Cruz."
+      },
+      "etiquetas_evento": [
+        "asesinato",
+        "crisis 1828-29"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": 9,
+      "mandatario": "José Miguel de Velasco (2.º período)",
+      "etapa_institucional": "Interinato / restauración crucista",
+      "fecha_inicio": "1829-01-01",
+      "fecha_fin": "1829-05-24",
+      "profesion_origen": "Militar",
+      "region_origen": "San Pablo de Guarayos, Santa Cruz, Bolivia",
+      "via_acceso": "Elegido/reconocido por el Congreso Constituyente en la transición posterior a Blanco",
+      "via_salida": "Entregó el mando a Andrés de Santa Cruz, quien arribó y asumió",
+      "partido_o_faccion": "Militar",
+      "tendencia_oficialismo": "Interinato / restauración crucista",
+      "modelo_economico": "Administración de transición y resolución de crisis diplomática",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Restauración de la elección original de Santa Cruz y transferencia de mando",
+      "controversias_repercusiones": "Gobierno de meses; legitimidad y fechas de transición tratadas de modo desigual por cronologías",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Andrés de Santa Cruz",
+          "facción crucista",
+          "Agustín Gamarra"
+        ],
+        "tendencias": [
+          "faccionalismo",
+          "restauración"
+        ],
+        "analisis": "Período interino separado del primer mandato de Velasco."
+      },
+      "etiquetas_evento": [
+        "interinato",
+        "restauración"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 10,
+      "mandatario": "Andrés de Santa Cruz",
+      "etapa_institucional": "Caudillismo militar / modernización estatal centralizada",
+      "fecha_inicio": "1829-05-24",
+      "fecha_fin": "1839-02-17",
+      "profesion_origen": "Militar, político y administrador",
+      "region_origen": "La Paz, Bolivia",
+      "via_acceso": "Asumió al ser reconocida la elección de 1828; reelecciones y legitimación por asambleas/congresos",
+      "via_salida": "Derrocado tras derrota de la Confederación en Yungay y golpe de Velasco",
+      "partido_o_faccion": "Independiente; corriente crucista",
+      "tendencia_oficialismo": "Caudillismo militar / modernización estatal centralizada",
+      "modelo_economico": "Reorganización fiscal, administración central, codificación legal y promoción de comercio; integración peruano-boliviana",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Constituciones de 1831 y 1834; códigos civil, penal, comercial, minería y procedimientos; fortalecimiento administrativo; proyecto Confederación Perú-Boliviana (1836)",
+      "controversias_repercusiones": "Confederación enfrentó oposición en Perú, Chile y Argentina; Guerra de la Confederación, derrota en Yungay (1839), caída y exilio",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Miguel de Velasco",
+          "Agustín Gamarra",
+          "oposición peruana",
+          "Chile",
+          "Argentina/Rosas"
+        ],
+        "tendencias": [
+          "crucismo",
+          "centralismo",
+          "integracionismo confederado"
+        ],
+        "analisis": "Periodo de construcción estatal y proyecto confederado; alta conflictividad externa culminó con caída."
+      },
+      "etiquetas_evento": [
+        "constituciones 1831/1834",
+        "Confederación",
+        "guerra"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    {
+      "id": 11,
+      "mandatario": "Mariano Enrique Calvo (interino, autoridad en ausencia de Santa Cruz)",
+      "etapa_institucional": "Interinato en ausencia del titular",
+      "fecha_inicio": "1838-07-18",
+      "fecha_fin": "1839-02-17",
+      "profesion_origen": "Abogado y administrador",
+      "region_origen": "Chuquisaca, Bolivia (origen comúnmente consignado; verificación biográfica pendiente)",
+      "via_acceso": "Encargado del Estado boliviano mientras Santa Cruz dirigía la Confederación desde Perú",
+      "via_salida": "Derrocado por Velasco al caer la Confederación",
+      "partido_o_faccion": "Independiente / administración crucista",
+      "tendencia_oficialismo": "Interinato en ausencia del titular",
+      "modelo_economico": "Administración estatal subordinada al proyecto confederado; continuidad fiscal",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Continuidad del aparato estatal durante ausencia del presidente",
+      "controversias_repercusiones": "Mando simultáneo a Santa Cruz en el exterior; legitimidad y fechas varían según se cuenta gobierno de Bolivia vs Confederación",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Miguel de Velasco",
+          "oposición anti-confederada",
+          "facciones militares"
+        ],
+        "tendencias": [
+          "crucismo",
+          "interinato",
+          "crisis"
+        ],
+        "analisis": "Registro separado porque ejerció mando interno boliviano de forma concurrente; la superposición es deliberada."
+      },
+      "etiquetas_evento": [
+        "interinato concurrente",
+        "caída Confederación"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 12,
+      "mandatario": "José Miguel de Velasco (3.º período)",
+      "etapa_institucional": "Restauracionismo / caudillismo militar",
+      "fecha_inicio": "1839-02-22",
+      "fecha_fin": "1841-06-10",
+      "profesion_origen": "Militar",
+      "region_origen": "San Pablo de Guarayos, Santa Cruz, Bolivia",
+      "via_acceso": "Golpe contra Calvo; posteriormente Congreso Constituyente lo legitimó",
+      "via_salida": "Derrocado por Sebastián Ágreda",
+      "partido_o_faccion": "Militar; anti-crucista",
+      "tendencia_oficialismo": "Restauracionismo / caudillismo militar",
+      "modelo_economico": "Restauración republicana, Constitución de 1839, reorientación hacia soberanía nacional",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Constitución de 1839; Sucre reconocida oficialmente como capital; medidas de restauración",
+      "controversias_repercusiones": "Inestabilidad, rebeliones y disputa entre velasquistas, crucistas y ballivianistas; tensión ante amenaza de anexión peruana",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Sebastián Ágreda",
+          "Mariano Enrique Calvo",
+          "José Ballivián",
+          "Andrés de Santa Cruz",
+          "Agustín Gamarra"
+        ],
+        "tendencias": [
+          "restauración",
+          "militarismo",
+          "anti-crucismo"
+        ],
+        "analisis": "El INE resalta la conmoción 1839–1841 y la amenaza a la soberanía nacional."
+      },
+      "etiquetas_evento": [
+        "constitución 1839",
+        "crisis 1841"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 13,
+      "mandatario": "Sebastián Ágreda (provisional)",
+      "etapa_institucional": "Interinato caudillista",
+      "fecha_inicio": "1841-06-10",
+      "fecha_fin": "1841-07-09",
+      "profesion_origen": "Militar",
+      "region_origen": "Bolivia (lugar de nacimiento no verificado)",
+      "via_acceso": "Golpe contra Velasco; gobierno de facto",
+      "via_salida": "Reemplazado por Mariano Enrique Calvo; su autoridad se atribuyó al retorno de Santa Cruz",
+      "partido_o_faccion": "Militar / crucista",
+      "tendencia_oficialismo": "Interinato caudillista",
+      "modelo_economico": "Sin programa económico conocido; administración militar",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Mando provisional en Cochabamba",
+      "controversias_repercusiones": "La incapacidad de Santa Cruz de regresar y el conflicto con Ballivián impidieron consolidación",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Mariano Enrique Calvo",
+          "José Ballivián",
+          "José Miguel de Velasco",
+          "Santa Cruz"
+        ],
+        "tendencias": [
+          "crucismo",
+          "caudillismo",
+          "interinato"
+        ],
+        "analisis": "Breve gobierno de facto, aproximadamente un mes según fuentes; fecha exacta puede diferir."
+      },
+      "etiquetas_evento": [
+        "interinato breve"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 14,
+      "mandatario": "Mariano Enrique Calvo (interino, segundo tramo)",
+      "etapa_institucional": "Interinato civil dentro de crisis caudillista",
+      "fecha_inicio": "1841-07-09",
+      "fecha_fin": "1841-09-22",
+      "profesion_origen": "Abogado",
+      "region_origen": "Chuquisaca, Bolivia (atribución a confirmar)",
+      "via_acceso": "Recibió el mando de Ágreda, en nombre del retorno de Santa Cruz",
+      "via_salida": "Derrocado por José Ballivián; el mando militar ballivianista tomó La Paz",
+      "partido_o_faccion": "Independiente / crucista",
+      "tendencia_oficialismo": "Interinato civil dentro de crisis caudillista",
+      "modelo_economico": "Administración de emergencia",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Continuidad formal de gobierno provisional",
+      "controversias_repercusiones": "Falta de control territorial, rivalidad Ballivián-Velasco y amenaza de Gamarra",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Ballivián",
+          "José Miguel de Velasco",
+          "Santa Cruz",
+          "Agustín Gamarra"
+        ],
+        "tendencias": [
+          "crucismo",
+          "interinato",
+          "guerra"
+        ],
+        "analisis": "Tramo provisional superado por la toma del poder de Ballivián."
+      },
+      "etiquetas_evento": [
+        "interinato",
+        "crisis Ingavi"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 15,
+      "mandatario": "José Ballivián",
+      "etapa_institucional": "Caudillismo militar / nacionalismo soberanista",
+      "fecha_inicio": "1841-09-27",
+      "fecha_fin": "1847-12-23",
+      "profesion_origen": "Militar",
+      "region_origen": "La Paz, Bolivia",
+      "via_acceso": "Golpe/proclamación militar tras toma de La Paz; elegido/legitimado por Convención Nacional",
+      "via_salida": "Renunció/abandonó el poder ante rebelión y sucesión de Guilarte",
+      "partido_o_faccion": "Militar; ballivianismo",
+      "tendencia_oficialismo": "Caudillismo militar / nacionalismo soberanista",
+      "modelo_economico": "Fomento de exploración territorial, comercio y vías hacia el oriente; estímulo a navegación y conexión fluvial",
+      "nivel_inestabilidad": 3,
+      "obras_gestion": "Victoria de Ingavi (1841) contra Gamarra consolidó independencia; reorganización militar; promoción de exploraciones y proyectos de integración fluvial",
+      "controversias_repercusiones": "Conflicto político persistente, facciones; su derrota política en 1847 y exilio; oposición y levantamientos",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Eusebio Guilarte",
+          "José Miguel de Velasco",
+          "facciones opositoras",
+          "Perú"
+        ],
+        "tendencias": [
+          "ballivianismo",
+          "militarismo",
+          "soberanismo"
+        ],
+        "analisis": "Ingavi fue decisivo para consolidar independencia; proyectos comerciales/fluviales no todos ejecutados."
+      },
+      "etiquetas_evento": [
+        "batalla Ingavi",
+        "exploración territorial"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": 16,
+      "mandatario": "Eusebio Guilarte (interino)",
+      "etapa_institucional": "Interinato constitucional",
+      "fecha_inicio": "1847-12-23",
+      "fecha_fin": "1848-01-02",
+      "profesion_origen": "Militar",
+      "region_origen": "La Paz, Bolivia (dato de nacimiento requiere verificación)",
+      "via_acceso": "Sucesión como presidente del Consejo Nacional/encargado de administración",
+      "via_salida": "Derrocado por Velasco en rebelión",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Interinato constitucional",
+      "modelo_economico": "Administración transitoria",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Transferencia/continuidad formal",
+      "controversias_repercusiones": "Golpe contra gobierno interino; retorno de Velasco",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José Miguel de Velasco",
+          "Manuel Isidoro Belzu"
+        ],
+        "tendencias": [
+          "interinato",
+          "caudillismo"
+        ],
+        "analisis": "Mandato de 10 días en ABNB; algunas fuentes indican fechas distintas."
+      },
+      "etiquetas_evento": [
+        "interinato breve"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 17,
+      "mandatario": "José Miguel de Velasco (4.º período)",
+      "etapa_institucional": "Caudillismo militar",
+      "fecha_inicio": "1848-01-18",
+      "fecha_fin": "1848-12-06",
+      "profesion_origen": "Militar",
+      "region_origen": "San Pablo de Guarayos, Santa Cruz, Bolivia",
+      "via_acceso": "Golpe; regreso al poder; Congreso Extraordinario lo eligió el 12 de septiembre",
+      "via_salida": "Derrocado por Belzu tras Yamparáez",
+      "partido_o_faccion": "Militar / velasquismo",
+      "tendencia_oficialismo": "Caudillismo militar",
+      "modelo_economico": "Administración conservadora de orden; sin grandes reformas económicas atribuidas",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Reorganización provisional; gobierno y Congreso durante guerra interna",
+      "controversias_repercusiones": "Rebelión de Belzu y conflicto militar; fechas de tramo provisional varían según registro",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Manuel Isidoro Belzu",
+          "José María Linares",
+          "facciones velasquistas"
+        ],
+        "tendencias": [
+          "velasquismo",
+          "caudillismo",
+          "guerra civil"
+        ],
+        "analisis": "Cuarto período de Velasco en listas históricas, con fechas del interinato en conflicto."
+      },
+      "etiquetas_evento": [
+        "guerra Yamparáez"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 18,
+      "mandatario": "José María Linares (interino durante rebelión)",
+      "etapa_institucional": "Interinato civil en guerra de facciones",
+      "fecha_inicio": "1848-10-12",
+      "fecha_fin": "1848-12-06",
+      "profesion_origen": "Abogado y político",
+      "region_origen": "Potosí, Bolivia",
+      "via_acceso": "Mando temporal recibido de Velasco mientras éste dirigía la guerra contra Belzu",
+      "via_salida": "Transferencia al gobierno de Belzu tras derrota velasquista",
+      "partido_o_faccion": "Independiente / civilista",
+      "tendencia_oficialismo": "Interinato civil en guerra de facciones",
+      "modelo_economico": "Continuidad administrativa y fiscal",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Administración temporal",
+      "controversias_repercusiones": "Coincide con el conflicto que culminó con la victoria de Belzu; tramo no siempre listado como presidencia",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Manuel Isidoro Belzu",
+          "José Miguel de Velasco"
+        ],
+        "tendencias": [
+          "civilismo",
+          "interinato",
+          "guerra"
+        ],
+        "analisis": "Registro concurrente de mando temporal según el documento de referencia."
+      },
+      "etiquetas_evento": [
+        "interinato concurrente"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 19,
+      "mandatario": "Manuel Isidoro Belzu",
+      "etapa_institucional": "Populismo/proteccionismo decimonónico",
+      "fecha_inicio": "1848-12-06",
+      "fecha_fin": "1855-08-15",
+      "profesion_origen": "Militar y político",
+      "region_origen": "La Paz, Bolivia (biografías suelen situar nacimiento en La Paz; verificar)",
+      "via_acceso": "Triunfo militar en Yamparáez; toma del poder",
+      "via_salida": "Entrega del poder a Jorge Córdova; retiro tras transición",
+      "partido_o_faccion": "Belcismo; base popular, artesanos y sectores urbanos; independiente formal",
+      "tendencia_oficialismo": "Populismo/proteccionismo decimonónico",
+      "modelo_economico": "Proteccionismo a manufacturas y artesanos; defensa de producción local y medidas de apoyo a sectores populares; debate libre comercio/protección",
+      "nivel_inestabilidad": 3,
+      "obras_gestion": "Apoyo a asociaciones artesanales, instrucción, guardias nacionales de artesanos; disposiciones de abolición esclavista según historia oficial; gestión de largo periodo",
+      "controversias_repercusiones": "Violencia política y atentados; oposición de élites; movilización popular y acusaciones de desorden; poder personalista",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Jorge Córdova",
+          "élites conservadoras",
+          "artesanos",
+          "sectores populares",
+          "Agustín Morales"
+        ],
+        "tendencias": [
+          "belcismo",
+          "proteccionismo",
+          "populismo",
+          "caudillismo"
+        ],
+        "analisis": "Gobierno con base social popular y políticas proteccionistas; el Bicentenario documenta artesanos y plebe urbana como soporte central."
+      },
+      "etiquetas_evento": [
+        "proteccionismo",
+        "artesanado",
+        "abolición esclavitud"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": 20,
+      "mandatario": "Jorge Córdova",
+      "etapa_institucional": "Caudillismo militar / continuidad belcista",
+      "fecha_inicio": "1855-08-15",
+      "fecha_fin": "1857-09-09",
+      "profesion_origen": "Militar",
+      "region_origen": "La Paz, Bolivia (lugar de nacimiento requiere verificación)",
+      "via_acceso": "Elegido/continuador del régimen belcista",
+      "via_salida": "Derrocado por José María Linares",
+      "partido_o_faccion": "Belcismo / personalismo militar",
+      "tendencia_oficialismo": "Caudillismo militar / continuidad belcista",
+      "modelo_economico": "Continuidad del proteccionismo belcista, economía minera y manufacturera sin evidencia de programa nuevo",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Continuidad del aparato de Belzu y respaldo de redes belcistas",
+      "controversias_repercusiones": "Golpes y conspiraciones; caída en 1857; represalias políticas posteriores, Córdova fue asesinado en 1861 durante Matanzas de Yáñez (ya fuera de mandato)",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José María Linares",
+          "José María Achá",
+          "facciones anti-belcistas"
+        ],
+        "tendencias": [
+          "belcismo",
+          "caudillismo",
+          "proteccionismo heredado"
+        ],
+        "analisis": "Gobierno de transición de 2 años; su caída inaugura el régimen de Linares."
+      },
+      "etiquetas_evento": [
+        "golpe 1857",
+        "matanzas 1861 posteriores"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 21,
+      "mandatario": "José María Linares",
+      "etapa_institucional": "Civilismo autoritario / reformismo",
+      "fecha_inicio": "1857-09-09",
+      "fecha_fin": "1861-01-14",
+      "profesion_origen": "Abogado y político",
+      "region_origen": "Potosí, Bolivia",
+      "via_acceso": "Golpe de Estado contra Córdova",
+      "via_salida": "Derrocado por junta militar en enero 1861",
+      "partido_o_faccion": "Linarismo; civilista",
+      "tendencia_oficialismo": "Civilismo autoritario / reformismo",
+      "modelo_economico": "Centralización, reformas tributarias y administrativas, plan comercial y apertura de rutas hacia Paraguay y ríos orientales",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Plan de vinculación fluvial y comercial; centralización y reformas administrativas; campaña contra corrupción y privilegios",
+      "controversias_repercusiones": "Dictadura y represión; su política de orden y reformas enfrentó resistencia; golpe militar en 1861",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Junta de enero 1861",
+          "José María Achá",
+          "facciones militares",
+          "oposición caudillista"
+        ],
+        "tendencias": [
+          "civilismo",
+          "reformismo",
+          "autoritarismo"
+        ],
+        "analisis": "Civilista, pero con régimen autoritario y enfrentamiento con élites y militares."
+      },
+      "etiquetas_evento": [
+        "plan comercial fluvial",
+        "reforma administrativa"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": 22,
+      "mandatario": "Junta de Gobierno (triunvirato; encabezada por José María de Achá, con Ruperto Fernández y Manuel Sánchez)",
+      "etapa_institucional": "Junta militar / transición",
+      "fecha_inicio": "1861-01-14",
+      "fecha_fin": "1861-05-04",
+      "profesion_origen": "Militares",
+      "region_origen": "Bolivia (orígenes de los miembros diversos)",
+      "via_acceso": "Golpe de Estado; junta/triunvirato",
+      "via_salida": "Transferencia al gobierno de Achá",
+      "partido_o_faccion": "Militar",
+      "tendencia_oficialismo": "Junta militar / transición",
+      "modelo_economico": "Administración provisional; sin política económica autónoma comprobable",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Restablecimiento de autoridad y transición a Achá",
+      "controversias_repercusiones": "Inestabilidad y ruptura institucional; composición y liderazgo de junta difieren en fuentes",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "José María Achá",
+          "facciones militares",
+          "oposición civil"
+        ],
+        "tendencias": [
+          "junta",
+          "golpe",
+          "militarismo"
+        ],
+        "analisis": "Junta de enero–mayo 1861; algunas fuentes identifican solo a Ruperto Fernández como cabeza formal."
+      },
+      "etiquetas_evento": [
+        "junta 1861"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 23,
+      "mandatario": "José María Achá",
+      "etapa_institucional": "Civilismo constitucional frágil / reformismo",
+      "fecha_inicio": "1861-05-04",
+      "fecha_fin": "1864-12-28",
+      "profesion_origen": "Militar",
+      "region_origen": "Cochabamba, Bolivia",
+      "via_acceso": "Elección/legitimación por Asamblea Constituyente tras junta",
+      "via_salida": "Derrocado por golpe de Melgarejo",
+      "partido_o_faccion": "Independiente; gobierno de coalición, “fusionista”",
+      "tendencia_oficialismo": "Civilismo constitucional frágil / reformismo",
+      "modelo_economico": "Debate de contribuciones y fiscalidad; apertura de rutas comerciales; administración de minería",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Constituyente, reforma administrativa y debate sobre liberalización; intentos de convocar elección competitiva",
+      "controversias_repercusiones": "Elecciones 1862 cuestionadas; conflicto entre rojos/linaristas y belcistas; golpe de Melgarejo",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Mariano Melgarejo",
+          "Ruperto Fernández",
+          "rojos",
+          "belcistas"
+        ],
+        "tendencias": [
+          "fusionismo",
+          "civilismo",
+          "militarismo en oposición"
+        ],
+        "analisis": "Gobierno constitucional en contexto de disputa militar; golpe de 1864."
+      },
+      "etiquetas_evento": [
+        "elecciones 1862",
+        "golpe 1864"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 24,
+      "mandatario": "Mariano Melgarejo",
+      "etapa_institucional": "Autoritarismo militar / liberalismo económico",
+      "fecha_inicio": "1864-12-28",
+      "fecha_fin": "1871-01-15",
+      "profesion_origen": "Militar",
+      "region_origen": "Tarata, Cochabamba, Bolivia",
+      "via_acceso": "Golpe de Estado; luego legitimación electoral/constitucional de 1870",
+      "via_salida": "Derrocado por rebelión encabezada por Agustín Morales y Casimiro Corral, con movilización indígena; huyó al exilio",
+      "partido_o_faccion": "Melgarejismo / facción militar; alianzas con élites mineras y terratenientes",
+      "tendencia_oficialismo": "Autoritarismo militar / liberalismo económico",
+      "modelo_economico": "Librecambismo; liberalización exportadora minera; contratos/concesiones; reformas fiscales; mercantilización de tierra comunal",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Introducción de maquinaria de vapor en Casa de Moneda; apertura de exportaciones de plata y cambios fiscales",
+      "controversias_repercusiones": "Dictadura, destierros y represión; decreto/leyes de tierras comunales (1866 y 1868) que facilitaron expropiación/venta; concesiones de límites con Brasil (1867) controvertidas; asesinato de Belzu en 1865; levantamientos indígenas y caída",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Agustín Morales",
+          "Casimiro Corral",
+          "comunidades indígenas",
+          "artesanos urbanos",
+          "oposición civil y militar",
+          "Aniceto Arce y Pedro Vargas (desterrados)"
+        ],
+        "tendencias": [
+          "melgarejismo",
+          "librecambismo",
+          "autoritarismo",
+          "despojo comunal"
+        ],
+        "analisis": "El régimen es uno de los casos más documentados de represión y despojo comunitario en el siglo XIX; la ley de 28-09-1868 declaró las tierras comunales propiedad estatal para su venta/arrendamiento."
+      },
+      "etiquetas_evento": [
+        "reforma tierras 1866/1868",
+        "tratado Brasil 1867",
+        "represión",
+        "Belzu asesinado"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": 25,
+      "mandatario": "Agustín Morales",
+      "etapa_institucional": "Liberalismo político y economía minera liberal",
+      "fecha_inicio": "1871-01-15",
+      "fecha_fin": "1872-11-27",
+      "profesion_origen": "Militar",
+      "region_origen": "La Paz, Bolivia",
+      "via_acceso": "Rebelión y golpe contra Melgarejo; Convención lo confirmó",
+      "via_salida": "Asesinado en el cargo, 27 noviembre 1872",
+      "partido_o_faccion": "Moralesismo; alianza con Casimiro Corral",
+      "tendencia_oficialismo": "Liberalismo político y economía minera liberal",
+      "modelo_economico": "Liberalización de exportación de plata; eliminación del monopolio estatal en exportación del mineral; reversión parcial de medidas agrarias de Melgarejo",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Restablecimiento de posesión comunal por circular de 1872; apertura comercial de plata; convocó/respaldó Convención",
+      "controversias_repercusiones": "Gobierno inestable y autoritario; violencia interna y asesinato del mandatario por su sobrino/ayudante; sucesión inmediata",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Casimiro Corral",
+          "Juan de Dios Bosque",
+          "facciones militares",
+          "oposición melgarejista"
+        ],
+        "tendencias": [
+          "liberalismo",
+          "reforma anti-despojo parcial",
+          "inestabilidad"
+        ],
+        "analisis": "Su caída puso fin a un gobierno que prometió revertir la política comunal de Melgarejo, pero su administración fue turbulenta."
+      },
+      "etiquetas_evento": [
+        "restitución tierras 1872",
+        "plata",
+        "asesinato"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 26,
+      "mandatario": "Juan de Dios Bosque (interino)",
+      "etapa_institucional": "Interinato constitucional",
+      "fecha_inicio": "1872-11-27",
+      "fecha_fin": "1872-11-28",
+      "profesion_origen": "Clérigo/autoridad civil; presidente de la Asamblea",
+      "region_origen": "Bolivia (lugar natal no confirmado)",
+      "via_acceso": "Sucesión constitucional como presidente de la Asamblea tras muerte de Morales",
+      "via_salida": "Entrega al Consejo de Estado/Tomás Frías",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Interinato constitucional",
+      "modelo_economico": "Continuidad administrativa de un día",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Aseguró continuidad formal tras asesinato",
+      "controversias_repercusiones": "Mandato de un día; algunas listas lo omiten",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Tomás Frías",
+          "Asamblea"
+        ],
+        "tendencias": [
+          "constitucionalismo",
+          "interinato"
+        ],
+        "analisis": "Figura poco incluida en listados; fuente documental de ABNB y archivo de referencia registran el interinato."
+      },
+      "etiquetas_evento": [
+        "interinato breve"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 27,
+      "mandatario": "Tomás Frías (1.º período)",
+      "etapa_institucional": "Civilismo constitucional",
+      "fecha_inicio": "1872-11-28",
+      "fecha_fin": "1873-05-09",
+      "profesion_origen": "Abogado y político civil",
+      "region_origen": "Potosí, Bolivia",
+      "via_acceso": "Sucesión constitucional; presidente del Consejo de Estado",
+      "via_salida": "Entrega a Adolfo Ballivián tras elección presidencial",
+      "partido_o_faccion": "Independiente / civilista",
+      "tendencia_oficialismo": "Civilismo constitucional",
+      "modelo_economico": "Orden fiscal, administración, política de comercio y transición a gobierno electo",
+      "nivel_inestabilidad": 3,
+      "obras_gestion": "Administración constitucional y convocatoria/organización de transición electoral",
+      "controversias_repercusiones": "Inestabilidad heredada; enfrentamiento de facciones y cambios presidenciales frecuentes",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Adolfo Ballivián",
+          "Congreso",
+          "facciones militares"
+        ],
+        "tendencias": [
+          "civilismo",
+          "constitucionalismo"
+        ],
+        "analisis": "Mandato de seis meses; gobierno civil en un ciclo de alta inestabilidad."
+      },
+      "etiquetas_evento": [
+        "civilismo"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 28,
+      "mandatario": "Adolfo Ballivián",
+      "etapa_institucional": "Civilismo constitucional / liberal moderado",
+      "fecha_inicio": "1873-05-09",
+      "fecha_fin": "1874-02-14",
+      "profesion_origen": "Militar y político; perfil civil-militar",
+      "region_origen": "La Paz, Bolivia",
+      "via_acceso": "Elegido por Congreso Nacional en 1873",
+      "via_salida": "Murió en el cargo por enfermedad, 14 febrero 1874",
+      "partido_o_faccion": "Partido Rojo",
+      "tendencia_oficialismo": "Civilismo constitucional / liberal moderado",
+      "modelo_economico": "Política de estabilización y administración fiscal; economía de exportación minera",
+      "nivel_inestabilidad": 3,
+      "obras_gestion": "Continuidad constitucional y administración; no atribuir grandes obras sin evidencia",
+      "controversias_repercusiones": "Enfermedad y muerte en mandato; dificultades de gobernabilidad y oposición política",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Tomás Frías",
+          "facciones rojas",
+          "Congreso"
+        ],
+        "tendencias": [
+          "partido rojo",
+          "civilismo"
+        ],
+        "analisis": "La muerte en ejercicio provocó sucesión constitucional de Frías."
+      },
+      "etiquetas_evento": [
+        "sucesión por fallecimiento"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 29,
+      "mandatario": "Tomás Frías (2.º período)",
+      "etapa_institucional": "Civilismo constitucional",
+      "fecha_inicio": "1874-02-14",
+      "fecha_fin": "1876-05-04",
+      "profesion_origen": "Abogado y político civil",
+      "region_origen": "Potosí, Bolivia",
+      "via_acceso": "Sucesión constitucional tras muerte de Ballivián; asunción constitucional el 14 febrero 1874",
+      "via_salida": "Derrocado por golpe de Hilarión Daza",
+      "partido_o_faccion": "Independiente / civilista",
+      "tendencia_oficialismo": "Civilismo constitucional",
+      "modelo_economico": "Administración fiscal austera; economía minera/exportadora; reformas tributarias y modernización administrativa",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Constitución de 1874; reformas de administración, educación y finanzas; política de prudencia fiscal",
+      "controversias_repercusiones": "Golpe de Daza; crisis de legitimidad electoral y tensiones con militares; oposición política",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Hilarión Daza",
+          "facciones militares",
+          "oposición liberal y conservadora"
+        ],
+        "tendencias": [
+          "civilismo",
+          "constitucionalismo",
+          "austeridad"
+        ],
+        "analisis": "Segundo mandato hasta el golpe de mayo de 1876."
+      },
+      "etiquetas_evento": [
+        "constitución 1874",
+        "golpe Daza"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 30,
+      "mandatario": "Hilarión Daza",
+      "etapa_institucional": "Caudillismo militar / centralización autoritaria",
+      "fecha_inicio": "1876-05-04",
+      "fecha_fin": "1879-12-28",
+      "profesion_origen": "Militar",
+      "region_origen": "Sucre, Bolivia",
+      "via_acceso": "Golpe de Estado; provisional y luego legitimado por Asamblea Constituyente en 1877",
+      "via_salida": "Derrocado durante Guerra del Pacífico; abandono del mando y destitución en Tacna, diciembre 1879",
+      "partido_o_faccion": "Dazismo / facción militar",
+      "tendencia_oficialismo": "Caudillismo militar / centralización autoritaria",
+      "modelo_economico": "Economía dependiente de plata y exportaciones; fiscalidad de guerra; concesiones y presión por ingresos; contexto de crisis fiscal",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Reorganización militar y Legión Boliviana; centralización estatal de educación; esfuerzos de defensa en Guerra del Pacífico",
+      "controversias_repercusiones": "Guerra del Pacífico; crisis militar y fiscal; controversia por política de contingentes/retorno a Bolivia, caída en diciembre 1879; fuentes debaten responsabilidad y circunstancias",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Narciso Campero",
+          "Serapio Reyes Ortiz",
+          "Pedro José de Guerra",
+          "oposición civil",
+          "Chile",
+          "Perú"
+        ],
+        "tendencias": [
+          "caudillismo",
+          "autoritarismo",
+          "guerra",
+          "crisis fiscal"
+        ],
+        "analisis": "Gobierno de facto/constitucionalizado en 1877; cae tras desastre militar y crisis en guerra, no debe simplificarse como causal único de derrota."
+      },
+      "etiquetas_evento": [
+        "guerra del pacífico",
+        "caída 1879",
+        "crisis militar"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": 31,
+      "mandatario": "Pedro José de Guerra (delegado, presidente del Consejo de Ministros)",
+      "etapa_institucional": "Administración civil en guerra",
+      "fecha_inicio": "1879-04-17",
+      "fecha_fin": "1879-09-10",
+      "profesion_origen": "Abogado/político; ministro y presidente del Consejo de Ministros",
+      "region_origen": "Bolivia (lugar de nacimiento no verificado)",
+      "via_acceso": "Mando delegado por Daza mientras éste se encontraba en campaña",
+      "via_salida": "Murió en el cargo; autoridad delegada retomada/reorganizada",
+      "partido_o_faccion": "Independiente",
+      "tendencia_oficialismo": "Administración civil en guerra",
+      "modelo_economico": "Administración fiscal y abastecimiento en guerra; sin programa económico autónomo",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Continuidad del poder ejecutivo y administración durante ausencia de Daza",
+      "controversias_repercusiones": "Mando delegado concurrente; guerra y emergencia; fechas de fuentes difieren",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Hilarión Daza",
+          "Serapio Reyes Ortiz",
+          "Congreso",
+          "mandos militares"
+        ],
+        "tendencias": [
+          "interinato de guerra",
+          "civilismo"
+        ],
+        "analisis": "Se conserva como autoridad concurrente y no se contabiliza como presidente separado de Daza en algunos listados."
+      },
+      "etiquetas_evento": [
+        "mando delegado",
+        "Guerra del Pacífico"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 32,
+      "mandatario": "Serapio Reyes Ortiz (delegado, presidente del Consejo de Ministros)",
+      "etapa_institucional": "Civilismo conservador / administración de guerra",
+      "fecha_inicio": "1879-09-11",
+      "fecha_fin": "1879-12-28",
+      "profesion_origen": "Abogado y político",
+      "region_origen": "Chuquisaca, Bolivia (nacimiento probable; verificación pendiente)",
+      "via_acceso": "Mando delegado por Daza en ausencia durante la guerra",
+      "via_salida": "Terminó al cambio de poder tras derrocamiento de Daza; junta de La Paz",
+      "partido_o_faccion": "Conservador / independiente de mando delegado",
+      "tendencia_oficialismo": "Civilismo conservador / administración de guerra",
+      "modelo_economico": "Administración de crisis, defensa y abastecimiento",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Continuidad del gobierno y conducción administrativa en emergencia",
+      "controversias_repercusiones": "Mandato delegado concurrente, crisis de guerra y división de legitimidades",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Hilarión Daza",
+          "Uladislao Silva",
+          "Narciso Campero",
+          "mandos militares"
+        ],
+        "tendencias": [
+          "administración de guerra",
+          "conservadurismo"
+        ],
+        "analisis": "Registro temporal según el documento; no equivale a una presidencia plena."
+      },
+      "etiquetas_evento": [
+        "mando delegado",
+        "Guerra del Pacífico"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 33,
+      "mandatario": "Uladislao Silva (Junta de Gobierno de La Paz)",
+      "etapa_institucional": "Junta militar / crisis de legitimidad",
+      "fecha_inicio": "1879-12-28",
+      "fecha_fin": "1880-01-19",
+      "profesion_origen": "Militar",
+      "region_origen": "Bolivia (origen no verificado)",
+      "via_acceso": "Golpe de Estado en La Paz; encabezó junta",
+      "via_salida": "La junta designó a Narciso Campero; no reconocida por todos los departamentos",
+      "partido_o_faccion": "Militar / junta paceña",
+      "tendencia_oficialismo": "Junta militar / crisis de legitimidad",
+      "modelo_economico": "Administración de guerra y emergencia",
+      "nivel_inestabilidad": 5,
+      "obras_gestion": "Mando provisional, coordinación política en La Paz",
+      "controversias_repercusiones": "Junta no reconocida nacionalmente; disputa por sucesión tras caída de Daza y guerra",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Narciso Campero",
+          "Aniceto Arce",
+          "Serapio Reyes Ortiz",
+          "autoridades departamentales"
+        ],
+        "tendencias": [
+          "junta",
+          "militarismo",
+          "guerra"
+        ],
+        "analisis": "Junta de 22 días (según ABNB); otros listados varían uno o dos días."
+      },
+      "etiquetas_evento": [
+        "junta 1879-80",
+        "sucesión Daza"
+      ],
+      "fuentes": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "id": 34,
+      "mandatario": "Narciso Campero (inicio de gobierno; continuidad fuera del límite solicitado)",
+      "etapa_institucional": "Civilismo militar / reorganización posguerra",
+      "fecha_inicio": "1880-01-19",
+      "fecha_fin": "1884-09-04",
+      "profesion_origen": "Militar e ingeniero (formación militar; profesionalidad técnica)",
+      "region_origen": "Tarija, Bolivia",
+      "via_acceso": "Designado por la junta paceña el 19 de enero de 1880 (Archontology/ABNB chronology; La Patria lists 18 January); elegido por Convención Nacional el 31 de mayo de 1880",
+      "via_salida": "Concluyó mandato en 1884; el dataset incluye período completo para integridad biográfica, aunque la ventana de estudio termina al inicio",
+      "partido_o_faccion": "Independiente; posteriormente vinculado al Partido Liberal",
+      "tendencia_oficialismo": "Civilismo militar / reorganización posguerra",
+      "modelo_economico": "Reconstrucción posguerra; atención a minería de plata y recursos del Oriente/caucho; Estado buscando recuperar control aduanero y territorial",
+      "nivel_inestabilidad": 4,
+      "obras_gestion": "Convención Nacional de 1880; reorganización del Estado; delegación de investigación en Oriente/Beni (1884) sobre caucho, frontera, fortines y controles fiscales",
+      "controversias_repercusiones": "Crisis de posguerra y debate sobre paz; tensiones entre élites mineras conservadoras y liberales; vicepresidencia de Aniceto Arce en 1880 y ruptura/exilio político La fecha inicial aparece como 18 o 19 de enero según la compilación; aquí se adopta 19 de enero de 1880, consistente con Archontology y el documento base. El período 1880–1884 se incluye para contexto, no todo pertenece al corte.",
+      "oposicion_y_panorama_politico": {
+        "actores": [
+          "Aniceto Arce",
+          "Partido Conservador",
+          "Partido Liberal",
+          "élite minera",
+          "autoridades del Oriente"
+        ],
+        "tendencias": [
+          "posguerra",
+          "reorganización estatal",
+          "civilismo militar"
+        ],
+        "analisis": "Incluido como registro de comienzo de mandato; sus hechos de 1880–1884 se etiquetan como fuera del corte enero de 1880."
+      },
+      "etiquetas_evento": [
+        "inicio de Campero",
+        "límite cronológico",
+        "posguerra",
+        "fecha inicial discrepante entre fuentes"
+      ],
+      "fuentes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ]
+}

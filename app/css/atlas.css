@@ -1,0 +1,54 @@
+.maquina{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;margin:0 0 22px;padding:14px 18px;border:1px solid var(--line);border-radius:17px;background:#ffffffeb;backdrop-filter:blur(12px);box-shadow:var(--shadow)}
+.maquina-control{display:flex;align-items:center;gap:12px;min-width:min(420px,100%)}
+.maquina-control input[type=range]{flex:1}
+#anioPlay{width:38px;height:38px;border-radius:50%;border:0;background:var(--deep);color:#fff}
+.maquina h3{font:700 16px 'Manrope';margin:0;color:var(--deep)}
+.maquina p{margin:2px 0 0;font-size:13px;color:var(--muted);max-height:4.6em;overflow:auto}
+.gemelo{border:1px solid var(--line);background:#fff;color:var(--blue);border-radius:999px;padding:3px 11px;margin:4px 4px 0 0;font-weight:700;font-size:12px}
+.gemelo:hover{background:var(--sky)}
+#anioGemelos{grid-column:2;font-size:12px;color:var(--muted)}
+input[type=range]{accent-color:var(--blue)}
+.control{display:flex;flex-direction:column;gap:3px;min-width:170px}
+.control label{font-size:12px;color:var(--muted)}
+.control output{color:var(--deep);font-weight:700;font-size:12px}
+.panel-controles{display:flex;flex-wrap:wrap;gap:16px 22px;margin-bottom:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#ffffffc7}
+.periodo-sombra{fill:#dff2ff;opacity:.45}.periodo-sombra.alterno{fill:#bfe5fa;opacity:.25}
+.periodo-etiqueta{fill:var(--muted);font-size:9.5px;letter-spacing:.04em}
+.linea-cruda{fill:none;stroke:#9ac7de;stroke-width:1.2}
+.banda{fill:#146aa6;opacity:.12}.banda.proyectada{fill:#52c4de;opacity:.28}
+.ruptura{stroke:var(--warn);stroke-width:1.5;stroke-dasharray:5 4}.ruptura-etiqueta{fill:var(--warn);font-size:11px;font-weight:700}
+.marca-evento{fill:#b67435;opacity:.7;stroke:#fff;stroke-width:1}
+.cursor{stroke:var(--deep);stroke-width:1.5}
+.zona-futuro{fill:#fff;opacity:.55}
+.linea-proyectada{fill:none;stroke:var(--deep);stroke-width:3;stroke-dasharray:2 5;stroke-linecap:round}
+.punto-rareza{fill:#9ac7de;opacity:.8;cursor:pointer}.punto-rareza.marcado{fill:var(--warn);opacity:1}
+.insight,.capitulo,.anomalia{cursor:pointer}
+.capitulo.actual,.anomalia.actual{border-color:var(--blue);box-shadow:0 0 0 2px #52c4de55}
+.capitulo button{margin-top:12px}
+.cuadricula{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px}
+.relato{margin:14px 0;padding:18px 22px;border-left:3px solid var(--cyan);background:#fff;border-radius:0 14px 14px 0}
+.relato p{margin:0;color:var(--ink);font-size:15.5px;line-height:1.65}
+.chart-wrap svg.chart{display:block}
+.zoom-periodos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.zoom-periodos button{padding:5px 10px;font-size:12px}
+@media(max-width:700px){.maquina{grid-template-columns:1fr}#anioGemelos{grid-column:1}}
+.prediccion-ideologica,.dataset-definitivo{margin:16px 0}.prediccion-ideologica h3,.dataset-definitivo h3{margin:6px 0}.orientacion-barras{display:grid;gap:9px;margin:16px 0}.orientacion-fila{display:grid;grid-template-columns:145px minmax(100px,1fr) 44px;gap:10px;align-items:center;font-size:13px}.orientacion-fila strong{text-align:right;color:var(--blue)}.orientacion-partidos{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}.orientacion-partidos strong{font-size:13px;margin-right:7px}.dataset-definitivo details,.prediccion-ideologica details{margin-top:10px}.dataset-definitivo summary,.prediccion-ideologica summary{cursor:pointer;color:var(--blue);font-weight:700;padding:8px 0}.dataset-definitivo .table-wrap,.prediccion-ideologica .table-wrap{max-height:480px}.dataset-definitivo td,.prediccion-ideologica td{white-space:normal;min-width:80px}.dataset-definitivo td:last-child{min-width:300px}@media(max-width:580px){.orientacion-fila{grid-template-columns:110px minmax(60px,1fr) 40px}}
+.operation-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:16px}.pasos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0}.pasos-grid label{display:flex;align-items:center;gap:9px;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#f9fdff;font-size:13px}.op-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.op-log{margin:16px 0}.op-log pre{min-height:140px;max-height:360px}.op-file-label{display:inline-block;margin-top:10px;color:var(--blue);text-decoration:underline;cursor:pointer}.pasos-grid input{accent-color:var(--blue)}#opScrape:disabled,#opEjecutar:disabled,#opDataset:disabled,#opSnapshot:disabled{opacity:.6;cursor:wait}@media(max-width:760px){.operation-grid{grid-template-columns:1fr}.pasos-grid{grid-template-columns:1fr}}
+/* Extracción de texto / minería textual */
+.minera-summary,.mineria-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0}
+.mineria-stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;min-width:0}
+.mineria-stat strong{display:block;color:var(--deep);font:800 26px 'Manrope';letter-spacing:-.04em;overflow-wrap:anywhere}
+.mineria-stat span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.mineria-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}
+.mineria-tabs button.active{background:var(--deep);border-color:var(--deep);color:#fff}
+.mineria-panel{display:none}.mineria-panel.active{display:block;animation:enter .25s var(--ease-out)}
+.mineria-toolbar{margin-bottom:10px}.mineria-toolbar input{min-width:min(320px,100%);flex:1}
+#mineriaAnual,#mineriaDocumentos{font-variant-numeric:tabular-nums}
+#mineriaMuestrasNegativas td:last-child,#mineriaMuestrasPositivas td:last-child{white-space:normal;min-width:280px;max-width:520px}
+#mineriaMuestrasNegativas td:nth-child(2),#mineriaMuestrasPositivas td:nth-child(2){font-variant-numeric:tabular-nums}
+@media(max-width:700px){.mineria-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.mineria-toolbar input{min-width:100%}}
+
+#mineriaDocumentos td:first-child{white-space:normal;min-width:220px;max-width:420px}
+
+/* Guía didáctica: Minería de carbón */
+.carbon-intro{padding:24px 28px;background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:16px}.carbon-intro h3{font:700 22px 'Manrope';margin:0 0 9px;color:var(--deep)}.carbon-intro p{max-width:900px;color:var(--muted);margin:8px 0}.carbon-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.carbon-flow>div{padding:15px 17px;border:1px solid var(--line);border-radius:13px;background:#fff}.carbon-flow strong{display:block;color:var(--deep);font:700 14px 'Manrope';margin-bottom:5px}.carbon-flow span{display:block;color:var(--muted);font-size:12px}.carbon-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.carbon-grid .card{transform:none}.carbon-grid ol,.carbon-grid ul{padding-left:21px;margin:12px 0;color:var(--muted)}.carbon-grid li{margin:7px 0}.carbon-grid p{margin:8px 0}.carbon-formula{font:700 24px 'Manrope';color:var(--blue);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}@media(max-width:760px){.carbon-grid,.carbon-flow{grid-template-columns:1fr}}

@@ -1,0 +1,374 @@
+{
+  "consultado": "2026-11-29T06:11:25.863Z",
+  "proveedor": "Google News RSS",
+  "busquedas": [
+    "Bolivia (presidenciable OR \"candidato presidencial\" OR \"candidata presidencial\")",
+    "Bolivia (\"candidatura presidencial\" OR \"candidato a presidente\" OR \"candidata a presidenta\")",
+    "Bolivia elecciones presidenciales 2030 candidatos partidos"
+  ],
+  "criterio": "Titulares sobre presidenciables, candidaturas o elecciones presidenciales; cada mención requiere revisión humana.",
+  "nota": "Una mención periodística no confirma una candidatura. Partido e ideología no se infieren automáticamente.",
+  "errores": [],
+  "menciones": [
+    {
+      "titulo": "🔴 Elecciones 2026: lista completa de candidatos a alcalde en distritos de Lima Metropolitana - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT093bzBYVFhMSi1CZHlwNUUwWE1kTnJNSEFHc3cwUnUwY05YcHZMTDA3YUFZRkd5Nkd0R3dFR3puRWVQWkVsdlVLdEVUUzVUalluYzNiV0lwMHFoemNFRzY2ZkZTMDA1Q0RRNkdWcERjMEVzOTc5cmpIOGFselhTT1J5dURxanBtdkR5QjAyUXVWWVNFcmNBWlVWdGFER19VeGJZS1lyUXBoeFNMVHRYMWwwVWFXNUNuU2xXUUE1cTN6R196eWNOUHRRUFkySGFqeXptRlE4bGN2aU1E?oc=5",
+      "medio": "Facebook",
+      "publicado": "2026-09-29T07:00:00.000Z"
+    },
+    {
+      "titulo": "Lula da Silva oficializa su candidatura presidencial en Brasil - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVNTenhtbDROTzEyZHFueXRaYzRVQmttQzVIMUZhaDNydEVrcVNXbjJsbUJ1SDdNUEpPMWpJcmJLbjhFbFlKc0QwX3h5ZjlGTnVlVllZamVGNklTTjZmWjg4V0hNRnRCalBNTDFObFZTaVdaN2xkR1VFc3JwWXNYX2xoc29fOEtjdUxYTU9DdkJVN2piV2hvbzBpeXJnTERhOHlEYQ?oc=5",
+      "medio": "La Patria Bolivia",
+      "publicado": "2026-08-02T07:00:00.000Z"
+    },
+    {
+      "titulo": "Flávio Bolsonaro oficializa su candidatura presidencial - El Diario - Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamxFV3dUTG5nV3AxVVB6LTdvbVNWMkJwOGZya1Q4YXhYZjd5SEdoT2dxNHVZbWxJdmRCWmM5c3N4NWl0SE9tS094Qm1haWlKZVR2TXRZTExQU3Fod3ljMk9Gck9iYVdqYUJna3dmVUZzRjdlc3ZwbXJ1dnF1OGt0RXdYVmtVNlYwY0Z3cl81NTQ3X2VzR1htWUlIYVEwSVQ5?oc=5",
+      "medio": "El Diario - Bolivia",
+      "publicado": "2026-07-26T07:00:00.000Z"
+    },
+    {
+      "titulo": "Estos son los 11 candidatos a la presidencia de Colombia para el periodo 2026-2030 - RTVC Noticias",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWYzaW0tN01BU1A0SlllakdxNkljcG5aUmtHclp6Y0dkMWoxOG5oSHRMc25MczFLX2FpckNvUW5GVWpsTXRKQjRZQmdYYUFKbVljU2JJX2g0Q3FvT2hDbzlDV21UMFZIMEJ3aHpyQVJONWhjWnNiUXJLR2d2SjV2Tkcyak5JN0trTHp3d1lId1NWTGtCcVFaRFFJRlhCVEFIaURtWUtLc3JlRmNHMjJfMUFZZHBoUThVOUE?oc=5",
+      "medio": "RTVC Noticias",
+      "publicado": "2026-05-29T07:00:00.000Z"
+    },
+    {
+      "titulo": "Elecciones 2026: conoce aquí la lista de candidatos al Parlamento Andino - Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFVmWTg2SlBzbHRpSHd1ekI3TGQ3R1prLVh1cjRrMFp6THg4NjU0Y3hIbnZxbnlfTk45czBOWklzbkdFY1g4SjNadDBkbFdIWUNGTmk5RGZBaDl6VnZvWXF5c0diTjhjZlNNSFBXRko5cFBUOFN2QkZENl9nZVhpUE0wSjVrNnNDOGV2X2xWM19RQmpUQmZXZjZZcGtRV2RmTTdLYjEzX1FmcDFZMWFyWjh3?oc=5",
+      "medio": "Agencia Andina",
+      "publicado": "2026-03-21T07:00:00.000Z"
+    },
+    {
+      "titulo": "Resultados elecciones 2026: quiénes son los candidatos a la presidencia de Colombia y qué Congreso se encontrará el próximo mandatario tras las legislativas - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbkVxYS1sQzR6TVRhd3ZYd1dia1hZTUVPTVNidDJDZ2RubzhjQ3JnTThIZTVHeUczVHVxS3dFNWZSODNKOXdJc2kzbFhJSndSUlBjV0lWbUNEeWPSAWBBVV95cUxQMDZmM3hlLS1UeEFGQjFTVkJvUTFLSm5YUXlWVDFUYW9RbHFqWDZwdXp2Vlp1TnpHa1lURlNzaGNfZHZYZUZ2M2xKRDRNeUl0eTIyMEJLNUliMzd1b2x6RUY?oc=5",
+      "medio": "BBC",
+      "publicado": "2026-03-09T07:00:00.000Z"
+    },
+    {
+      "titulo": "Elecciones Colombia 2026: Quiénes son los candidatos elegidos para la carrera a la presidencia - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUlVCM1BVRldSVHh1aVcxWG9aRHdOLUZVaTdIaTZMWEZiNmVjT3YyQWo2T29sdmttckpxWjcwYnVLckU4RXM2MW5EOHpMNjNiZmVIOUlla01OZEVXWFVDeGxTeHM1elZCajdFSm9vR3hXMEJxaC1nZ2xieGs2a1A5c2xIYUxBRi1KQ2J3ZDgwLURsOUMtYUNvazlaQ1k3NERybVlyQUZDcmo5UWlVMGRRcV9tcE9ucTVmSkt5Wkd0ajNnYWU5LTEzeE9tXzdJXzTSAfABQVVfeXFMUE5wcWw0NlR1Z2hZQkcwX0tNdU0yZS1iYzE0MU5sZFR6czlScWpSQkR3Wnc2WVNDMjdPcDJRbUY1YkZZR2NVdlVCc2lCVmI3VjJjWDR1VU9WTzF0WDdpTlIydE9YcS1kS1lDdzdQVVZtQTdrR0VMelJtZ0tSN3pvMGRaU2VhcmJkRWdXeEpLcTN1SWE0aDZMcnVBcjdjaE90Q0tua0tTRzZGNmE1R21RVE56SUFqLVUtb0Ntb3BEcTBHeDYwQnlGMVBEZDFnR05SVG1XbG1Ybks5Y3BpRHYxRHJES0tTV0EwcS1aaWlFWHJh?oc=5",
+      "medio": "La Tercera",
+      "publicado": "2026-03-08T08:00:00.000Z"
+    },
+    {
+      "titulo": "Barcelona: Candidato a presidente propone llamar a Messi - El Diario - Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHBFQl85bmlSUGlXWW1DTXBrOWV5b2tVX3hBei16SG9ZRFBESURFNXBkY08ybWVBeGtnNjRPNGk0YlltNEtVMkhMZWF5dGFpaHNYQm42NzZCd3JiS0NtQU1mb1hOOTR5MjJwR1BfRkFodnB1VWR3dkpqOGFqakxTdzBSN3NEMWU1QXZkejBlTEVKVVVYdFVSekdMQkhXeHNJ?oc=5",
+      "medio": "El Diario - Bolivia",
+      "publicado": "2026-01-24T08:00:00.000Z"
+    },
+    {
+      "titulo": "La Justicia de Bolivia libera al ex candidato presidencial, Eduardo del Castillo - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcUVoemtmanJnajh0dWxxZ3BKZjA2ZE04bUdGN2gyYjJyRVpqWjVrcDlwMFhiWE4wUXpUd0t3NUVrVmN4NDdMT1d0UXdNZldIVFA4a0VtN1NWMUpTeU5nX0NBRWpQTDAtMFJFTlpSbzdqYUhvb1BnUVRkUEtEOWo1TkxEcVg?oc=5",
+      "medio": "EFE - Agencia de noticias",
+      "publicado": "2025-12-31T08:00:00.000Z"
+    },
+    {
+      "titulo": "Detienen en Bolivia al exministro de Gobierno y candidato presidencial Eduardo del Castillo - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzZ2VUpYT1NzNWp3R2wzTDB4c0NicHBhb3NRMTVFUjN5dVpRckdFN3FvbTlVc2tVQ2VsQ2NDRUNLSGo4LXhDVlRVY1VER2lmZjVvM05uV1NnYzMyY1ljZy1YRUFYWVgtOEZDZVRiLWxJeWRLdW1hcGRyMnE4MmdDRHFOdHZzQUpPNnlZRUh1eEEyNGRoRkFybUV2ZnUwaktERzBoT01kVU5lTGszaUZMTW5iTE5WSXktbFRTelBOaC00TGgwUklzQXV4MErSAe4BQVVfeXFMTWk2Q192NmhySGFORTJLa2tnSGFMandBaVFVZmYyMG5VTWtiY0NiYnlCRkZnTTZkeHFvWHR4TWJyblJLQnFsc1FCZWVwNjFxcEtncDZQQVpJc2puenNRd3d3c0Q2OXd5Vkh2cDc1dTF0eHlabk9SQ0hVTHFxZnRoQmZWLTczTEkyd3hnamozbS1VeE9zcXBzUmludXlqNWt4dWtmTG54azBTbm11ZTExem9pdTJ6bS1yaUJldmhYSG5DWTRVU0t5alE4N1d4UThmdUVGdTlJNDJqNUlUbmkzSEVseGZQQ184TFpyZG83QQ?oc=5",
+      "medio": "La Tercera",
+      "publicado": "2025-12-30T08:00:00.000Z"
+    },
+    {
+      "titulo": "Observatorio electoral por los derechos LGBTI+: Elecciones presidenciales de Chile. - CELAG Data",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalhZVTNRVjFGUjBsMkd5YkU1eXFmWl9tM1k3eWlzNTZJcU9UTFNmdDB6aGZTdzEyZEpwbmt3ai1WS3pnaVJhWkZyNUp0TTdVU09PRWhORURSTlRkMFF6R3JKX21Bc3RXN2RvOXBtY1RvMWNxNWwwa2RrQXJJM09neHlsYTlpOGdteEp6czZEN2tuV3hSOEloRTkyWHg0Zkl0YVZ3c2l3?oc=5",
+      "medio": "CELAG Data",
+      "publicado": "2025-11-14T08:00:00.000Z"
+    },
+    {
+      "titulo": "Estos son los planes de gobierno de los candidatos a la Presidencia de Honduras - Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0g1Z3AtYnlQelhPNTM3U0R2UUR3d0tic3hSbVVtYjh2Y3U3cnpYb3BDVGt0cU9iWGVNbkozbjZMSzJqak9aYzM3RkRVc1gxendRZzk3NFZuRnkwVW13U1p6ZDUzbm5KSlZ1c1dqeGVJY09DV084T1ZKdkQ4WXY3WENnaElMMmdhbDdzM2FrTTJHVXdzNkZKTmxxMEpaWTJabzE3VExJSFMwVnFsWE1DUm5LZ1Q3cHlTRnFSRVZyV0VOX3Bnc2V5UHJtM2tXdEHSAeMBQVVfeXFMTUJvZ3NlSUZxdmh2Q3UyZi1ORjNYaUc0ZlBhQXZ0RVFoNkthRFF4RFZhdlluUFltV1U2VDl0NHlBTnNuYUZDZk5NUlZrSmFudkExck0zN0xObmtBbVo4Y0Z6QkNVTkRSOHRyTDM1dURkbm50elNVVDlrZGFGWnVjZkVEUDNCeVNkQXFfUlNHbTRQeFEzZVJmX25QS0V2cVlBUlRjV0tVUi1yT3p0b204eXdGQmVJOGtpc05GR3NjbkxNejVEaHVNU3NzT0l3TE84ZWFlSFFHMVk5b19mM3pGak5FaGM?oc=5",
+      "medio": "Bloomberg Línea",
+      "publicado": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "titulo": "Jara, Kast, Matthei y Kaiser: las propuestas de los candidatos presidenciales para el deporte en Chile - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQk9GcDJsMDFIdFgyWS1CZ21icDUzZWVCYUdQZWNBdS1FOXNTSlVuNjVMUWFuX3A3UHEtUno3UVVIWGR1bzJMbHo2a0g3MnRtdkptQnQtakxtcmxvSEFjV3NPekdlTHl5NFp3VGtyREhuY0lXbmlBTkVaQWRFYy16QXpmYlhCYWxMNHgxNXFZd9IBsAFBVV95cUxQUUszRlJBdjJRMXFPMDRNb0FfRzA2aUV3QmdMZ2ZvX3ctaDJPRGFJVVRSTEkzaFdoSk5QeU1KZ01MR0xla25yMDhFQURyaFN4U3FXeTRRWFN3S3lyY2s4X3k5ZTNLYTBDZ041aGdIczFWWTZWU05jcWJ3akhtSlVIVGRyN1V5cWhkWExUZ0lyTEl5VUg0d1k1MUs4OFlxbURualdqVEZ2S3B3X0lGU0tUMA?oc=5",
+      "medio": "La Tercera",
+      "publicado": "2025-11-01T07:00:00.000Z"
+    },
+    {
+      "titulo": "Candidato a presidente de Chile promete cerrar la frontera con Bolivia: ‘Se acabó el chistecito’ - Opinión Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdUtsOTVIWkg4QVZSWDFzNVdZTmtYRklWdWg1YUU2QVEzNUVzcmhOVmV3dERIR0lBcl9ybjVhTXBpNTVUMGtVdVd0cEFPdElGeW5XWjNEOEsxNjdpVVVzTGd6WHdNUkFxeUwtZTFTSWx1c1loVDVEV2N1TG5hOU92LXdSY3o4RHNWNFBhMnRjdmhWZzBSTkNfamk3ZjRhX2lVdTF3VnE5ejZpajhsc1RPQ3o1bEpYeVRsNV9iRkU5V0dTN2VKcVYwaXM2RmRhUW_SAdQBQVVfeXFMT0tXVExFUTNlWnk1c2d2WFJhd2wwTThCNWt6aDBfSGpORVFYMHBrbDVuUUJjUXJ0VFRWLXFXV1VSLW0wLTJOYmdIRHNQMFE0YlZRWTBEZ2w2SkljSjcxTHZtZjM5UWdFREZaWkc5dEpCdDhuMXdRQkhNVGZWOGYwLWcwNkwxUzVjRG9Wa1hEOFFDQnc4ZnVDNHNFeklDZ0gyZGxvUURpa3RUaXplWFVyejZfT1RSTXBMTTlOZlJ5VmpLcjNLV3NQNUtvOGdYQW1RVU83TWw?oc=5",
+      "medio": "Opinión Bolivia",
+      "publicado": "2025-10-30T07:00:00.000Z"
+    },
+    {
+      "titulo": "Candidato a presidente de Chile advierte a Bolivia: ‘se acabó el chistecito, no van a volver a rematar un auto chileno’ - Erbol |",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkhsSWdmTkh3MVU3dmZQUG5ibmxVejg3cl9PTGVQSGJUWkpVZ0E4Z0lxS194ZFNheFZhd3AyX1c3SWxacU1tWUFTQVQ1QTQtYkh0Y0g2MC1ORV9jaG9NdUdsQWI1V2xMWWxYenY2eHlubzhDOEp4ajhadDZiaGhxMmNoTjFSUlU3elJPWkRnY1NjZ0tqbll0WmtTLVZaQThGVWtyVEVhUWlDZkZtc3otc1FJdDVPZjlfZUZXYXR4bXZ3b09qLXc?oc=5",
+      "medio": "Erbol |",
+      "publicado": "2025-10-30T07:00:00.000Z"
+    },
+    {
+      "titulo": "Jorge Quiroga, candidato a presidente de Bolivia: “Tenemos la oportunidad de cambiar el país por mucho tiempo” - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ01MZHBUbERxSmFTeTNmNlBPd0ZfZUZ1cHNCZG1VZGtIY1ZJVlE3aDI0UHkyd0hUUkV6dDk5M201S19Nbl9KRDNoVERUZTVKV05xRUNWZjNBbUhXYV9vZWN4R3EzZ2plekNiTUV6am0waGNtVFR2TF9HR3hjRXdNVGtaaldnZVQ3enRFSnJuTmNyLXhqeXgtZUpPNDQybk1UNTFJZ3M4bEpTU0VoNDlRcXM3bTV3VElNVmk5bksyazA0ZkxlUGpXVTBkZk5Vekx4cWR4ZWVpUV80S2V4R3hHUERRMmI5RzNlNHdhOXo3dlVkVGZUT01uNNIBkwJBVV95cUxQM05pQUtZcEZxdFoybkFpek4wdE1sYlRjbWVQWHd6eXlhYUZwQ3Z0czlLRWpkdzgxOVVEZk5RdjgtY3FJRE51akFjbVhuX1VfY3hTSml1bW9qOHlSZC0yaEVWUEEyUGFYYTctWWx3d3VOTC1MVThKVVdtSlpFVFJCdDRlSXVSWElQblVLdkNQdHdYbTFaelRxc3d1ajdqMEhHREdSbFJCZGdYXzhteU9VbGJ1Z2xOelA0LXg3Ulotem5uZnhDbjNfTmZaSVQyOEFmd3RpZElrczZNVmtRT05sOTlMdU1wd3BLZmZYWW5Bb0ppdWN6VURvWHlxaVJaeGV6bktZNGhLQl9yR25QbVhnU0JBRQ?oc=5",
+      "medio": "Infobae",
+      "publicado": "2025-10-19T07:00:00.000Z"
+    },
+    {
+      "titulo": "Los candidatos presidenciales de Bolivia enfrentan sus recetas para salir de la crisis económica: ayuda externa contra ajuste interno - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOWRPRG0wN1hLMFRKQWtMem56b3VPVEYyZTJpS3NpM0xNNWpDZGpVYXdPSy1oSmpYbXpQYUgxT1pZbXFzUmtyMVBlRUdKMHdKWFZZdWwzY1A0NEhlVFBNNGFDSVJGVFdDSkxFQjNLNkxpekNKSUhWMk1BZ0loQXF0LUtmS2tSazdUOEJPXzJrelA1bmVXcFVrMEdwRnhVTm1pN2JaRUNDZGRQSV9sN09KU3ozd21RZGpKZFlya1pCUG8teW5fOEV1YUx2TEpkYU10U0U4RlNISzUweGxFaFFBa1pUN085d3ZDOHNwWld0Q0Q0eW1HOVdITmhWaGNqN05fSU54MFdR0gGaAkFVX3lxTE1ualhBbFhweVgxZjV6TW82bUNUQjFRX25RWjRCYlZiWUZPQUhkWWJNMndzdXNuM055SFlMLWdabk9lZ2g3cE1oRFNSQUlnMU1qODNCSU9PQ052YVpyQmtzbzN5OG5Bemdlc1hqOExyYlI2NmFkUGlGOTFXSnJjeTFqd1JJcGppR0NBdVoya21uS1VaXzVoYUIzV2QwQlBwdnFkb0U5bjR6VXU2UDV0aXNDZ21La0Z3REZta0FmZ3BmRlNrWUdfSnlqRlVTMFpzYVpiSERvdElwR3NucFRQNGE5VkJEaGJyLWpJbko0VS1xd3RvM05TM2RYSzFuTF9nYkVQcnhJVTd2cm9tNHhjeWh0b1pGZF9kM2Z5dw?oc=5",
+      "medio": "EL PAÍS",
+      "publicado": "2025-10-13T07:00:00.000Z"
+    },
+    {
+      "titulo": "Rodrigo Paz, candidato a presidente de Bolivia: “Voy a gobernar para todos, sin crisis económica y con plena vigencia de la justicia” - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNT0JHTnAtc2Zzem9ESFhod1doSGhLaDVRaWlqbmpfLU53RXBCTTdQODk2RFM5aDdkbVBIRkEyS0s3Q3B2ODg5Qkd2UnE3ZVdacUJaUVA2eVJMLTZDZzB0bEg1emtZMmxKcU5sN1ZwUVlNVHNZeHVmQ1dFejg0TUQ4WXpqLTNkTDNNdHI2VW4wbVFLaDZ4cVBCSllPYld3RXhBMEo4eV9Qa2NZMTA3MjJMangzRGxFTTZTbmN6Z0NuVnlUMV90bTBCMmZqbU9ZTjdLRG04TF9wdUEzRmo1MDBpckdINDVIT0d2V1VQd2swWlI5U3JYdG5vem0tZmg2eDN3NEk3WjdINHlOTzE2Slc1VjNHUFcxZ9IBsAJBVV95cUxPblpEWUh5Z0Q3cmtKZEdDNGNoNjhTRDY1ZExrbjBORlBfY1YwcWo0cWVDQVNITmZZR1pWZkJHNFlzUDktTEZGMDc5UU5MUEVGQXVxWUtRQVFKS1lBZ0ZKMHNBbHVKQ0JWcWJReFBDd3hWZGx5cDVBRU41NlBUZUt5d01ubW95dGpHX2I2cW4wdmZMODFkX3JmRUhybm1fdEtjT3lZdUZyNzBrQ1MzZ2lOcm13U2l2enJQYThad0pFakVZRmZoekFyWkZJSFZLM0xLb1JnOGtMeEhlZFF4alg1a1hDWEJaQkdPRTFFN0tKNnlfeUI1WjlWZkhxZXFNVDBXeHlpVURwV1Z2SE9meDlrSExWRkVZZElxNVhpSC03cVhwbTg2UGxVeU5tbUN0RUNz?oc=5",
+      "medio": "Infobae",
+      "publicado": "2025-09-28T07:00:00.000Z"
+    },
+    {
+      "titulo": "La cita de Felipe Larraín con el candidato presidencial de Bolivia Rodrigo Paz - Clapes UC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2RJTjJqcXJja3UyUUctYk04WTk1OVQzRkk0WEN1eGI5UlBZZVRYOVJxLXVZT0ZYQ05GWmNXRXpFZTFDaTlodjN4aFRhcnBDV3JHeTFlLTZpbDVRUnhXZGdjZnRtMmhpSi0xakpaM0lmWjFCcGxoWjFRTHNocXdwWG5qaE5neTFtb1E2NW5SdGF6dXVGNm9CVDFZSDRGQ1l6aHZYT3NsNkVhb0dLYWcxRHVB?oc=5",
+      "medio": "Clapes UC",
+      "publicado": "2025-08-29T07:00:00.000Z"
+    },
+    {
+      "titulo": "Rodrigo Paz, candidato presidencial boliviano: \"Voy a reabrir las relaciones con Chile, Estados Unidos y todo aquel que sea un buen socio para que Bolivia se reactive\" - Tele13 Radio",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMmlGS2NWRExCWHlqOXI4bkdMZFlJZ1BmQzBFeElqeHhCSDJjRmpqRVdadUlKeGlIQ2F6OGh0bXVHYnBXOF9fMGg4bDZpY2NSM3lTWDRzajB5aC02UEo4RmpRRUItMzcwenFQdENZMUZ5cDBwM2JkQnZmdGdQT2JtcU15SVRlNTJ5YUhPeF9PZENYdmNoM0dzdklFVnpiU1JTU2hGZml6dHBHNHIzSUN5SnB1LW4yaTExZzFwQy1HVEJlTGl6NGYyNnJHZFpqTEpxd2hPT3RIV29KdktGeFY2ak1fSTZXS0VsWUI2c2FsWWx3ckFrd2lpRU8wdkdWa0ZNWFFfbUJ6bC1CNHVwSVFDaXNGeUVDZlVSaGJMb2NB?oc=5",
+      "medio": "Tele13 Radio",
+      "publicado": "2025-08-25T18:52:38.000Z"
+    },
+    {
+      "titulo": "Evo Morales aseguró que no apoya a ningún candidato presidencial en las elecciones de Bolivia - El Observador",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVUZmUEpsUWw4Mm43WjVteXhHNmVmd3p1UHRLODFLOURHSzJJZ205czlsS0ZIWHlMQmtfS0lyXzBudDlBcS1FOU12dmY2RUZ0ZUJJVVJDVWE4REZGT2FMMGE4MXlSY1VFSUhKMEstZEJIdl9XV2h4Wklpb0xHN2thUUw3U2F0aFJUNmEzdDJzZm9IUk9mQl9aaklyN2MtOVhHMm1BMHVxMy1zY0ZDWnp2U1BEbExCUDZpalhsUzJoamhQUTVkbHdsV3FOc03SAdIBQVVfeXFMTUtGOGJGTVBmSE9VZnJGS2ZzT1lJWVJYS2hzVTlBTTA4d0JqeG43bk5UQ19nQV8xWmZEZXZKVTRQY3dCQUltcEdpVHhpT0YydzExNk5lYVJ4aF9SR1BxTEY3ZmxKM3F0dHdIbDdMR0l0bVJfamh5U2pBOWxidEk2RHRHLWRvSXo2TDdvMXF0Z0s2TV9VSzVWeWN6eUJfRFBNdkdhNnY2R1pIX0huX0RIaE0weEM4d0FPelI4R1ZaT1p6amw1eU8yVE1OY1RVWUY3bTVB?oc=5",
+      "medio": "El Observador",
+      "publicado": "2025-08-17T07:00:00.000Z"
+    },
+    {
+      "titulo": "Eduardo del Castillo, exministro de Gobierno, es candidato presidencial del MAS para elecciones 2025 - Canal N",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMjluOEg1T0R1VUZtYXA1b1lCdk9BeGVaNkRqNGJja3pTd3dKTkRLRFZ4WlJuT05EemoyV2VwSUlEcmFSWVRBR0wtNWdFdlB4Q3hhQnN2UWl0amI3ZHVKLUdQT1RuS3VUUWxYZmt4Uml4eWJUcG1JOGpsMzdmVTBsSE94RFdYakswT0FIMUVveEpuQkVCalJCcA?oc=5",
+      "medio": "Canal N",
+      "publicado": "2025-08-15T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia llega el domingo a sus elecciones presidenciales 2025 sin candidatas - Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcEZQbWc5MF9SRzFYTngtX052Zk81eF93aUFuZkVYNmFnY1ZudDJLTmN6SlZKa2s5TDZ4OHpXUVU2M1djb1lsYWNHVWdXRUYzaVA5QnYyNXRaSUtfaGI2UWZQYjUyZVZuckJBNEZ2akl3b3hidlI4OTN0TUQ4akUya2JwaTl5ZXkyazFna0kwaW5sN1ZyeW9UNWVMOFZUYkJXaHFEaDZQRDBJc1ZPdERhVUwtb3Y1U0VPZHhvWGM2U05PTEhiaXdlYW1n0gHeAUFVX3lxTFB6UlFlOHd6NVJGMXRIUm0xSHJJRkJkYi1odE9kOEFWOU1xV0s5bUtDRTlhZjhiMnBqdVItbWo4TWtxTVZUWEZ3V2tEQ2duMkc4eEdvX25LczE1UUNSTzUtM29HdkV5WktjSWVPcU5ra3duSDQ3aVktR2JWSFJVbGFzcVVQWW51WEJuYjJSUlNLMjhPZUlvZGpJUWdrc01JUEFSenUtdGQ2Z2NnTDFsSGRRMFZPeVVwOHlXMnBxM2UwSjdGbTk3WDZpY19qNjBHems3XzQ4UTZzelJMalp6Zw?oc=5",
+      "medio": "Bloomberg Línea",
+      "publicado": "2025-08-15T07:00:00.000Z"
+    },
+    {
+      "titulo": "Rodríguez, Paz y Reyes Villa, candidatos que podrían sorprender en los comicios en Bolivia - Última Hora",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVozc3JRdjNTSEhEZTd2cmxEbUtTd01lV25CVExsVzNzaV9yYmZlS1hGWXJYZVF4NDVwb1Z4dnZNTm9lZDV5S3JlcTRRSVRxR3RjdEdIQm96eENieGZ3eDNVa2lNT3BqYldYX0lsbmlnWENLbW1UVVpiaE5CcjdGVVNwY2VoNW55cW1VWmE2ZXZMbko5ZEl2bnM1Ym4ydmY2MGVoWFN1QmdjWEZYa2swU3RtTnlxUdIBwwFBVV95cUxPaFlpeFdaa2dBdXVUV0NvVy13VlVpQW90a0NPdi1oZVI1RHNBWmF6TUF0bjBOSFRLQkMyMm91dGZKM0x5ZUlUUlhCWDhUbWdpZmk5ZEhYLUloZ1RfUUVYZWVBbDBrQmVpT3V4YXFlWldiQXZyZWFaUnJCbFQzLXRPdjlPcHZMYmVfLUYwbVBXZE94eXBkVUFXb0ZHSXFISkl4MWw5RDd4Y3labVdrRnZjUURlU2JrbXkxdjJXeDRINjYycW8?oc=5",
+      "medio": "Última Hora",
+      "publicado": "2025-08-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Ente electoral boliviano confirma Evo Morales no figura en ninguna lista de candidatos - El Nuevo Diario",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDhmVVV4OVRsNko4Ym1UTmhZMTRuMmY1RGZXa2o1YVdKZUM5N0FRZ3d5czBjQjEzNmFkVHdLRndYdnlyV2syQUpQMEs5RWhDYTU1V2pnYnJOLXFZUU5NNWpVRy1rSmY4MTVYTS02ejd4QUx6d0RfbjB0NUVIbllfSjY2TmpjOVZpRzREanU5MENjbXF4SC1YaWxRWVNRSFdWTnpJSXNuaUJZMWhMNklpcFdERVNSU2ZlVUNIWA?oc=5",
+      "medio": "El Nuevo Diario",
+      "publicado": "2025-08-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia entra en la recta final de sus presidenciales con dos candidatos de derecha a la cabeza - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWVyY3Vpa285aGxTbVZzOXdRVElUVE1ReEdSdFhxbEZQQXFhcThCT0FXMmdHTXUyZGpUQThUem9CRU9mOWNabTIxUkl5d0dCdVY3VlJrQmRJd055YnhoSVp6WnBkSjJia2tsbHBtdDVWRHVvcEtQODV0NkEtODV4ZzJfbmdtRlR4THo2MmxxTmR4Nkw1V3hGYlUxdDlSTWtiQ1FaWXptUm9wU2V0UTBhcnhjS0lMTjRKMzVLNGs4cWkxbHgtaEZuQ2xkVG40UEMyUDdLLTlqUnd4QUJQYVgzVFQ2ai0zbTg?oc=5",
+      "medio": "France 24",
+      "publicado": "2025-08-12T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia exigirá paridad de género en los binomios presidenciales de 2030: así funcionará - Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY2xfWVJ5RXZaWTRUUmpiWXg2eU1heWFJMFVkQXhZTG5tVUJ6djdqY0FrQ0F5bWJudXZKOTlnNTU5MGU2Y2pVcXRUQVNaODU4Y1BFbW5JTU9xeUxHOHhkeGtfNWppSDJ4aU5DNkpUWXNIaE42YVl6UmcxSkU4ZlAzYXloYm1FZ0VybUFtR1BQbFNSek5BZERzOTFxQWpKdkpVcTNPQ2hLYWUycFdITlR6X1pKdUhuaEp4eldxT3FIZEtuTGEtUGU0RnJGMUZPUjJHVnVKZWxMa23SAewBQVVfeXFMTXVpRm4xdk5DVkQ0OUxqUXFieUM4X3ZGdDBuaVlsUUFieVYxUFg1aVphS0FDeGlEYUFQWWNteThhdzA1ZkJVWmxsd3JCQmRReWRoQXM3dUtUOXd1c3ctcUkxa3pTdW1fX1ItSERQOGtjN0dVZ3llRFZ6eUJVOXJfbHNTSzh5SmMtZXN2Q0pRZUhjNmRRVlZZTm43UVBjbHVmNGpUMk91Q1VDS0FJY0NDX3NXWkVrRU1qanBZdjRIOEFBQjdyNTRhTVNMNHNtWmx5MC14U3Z4akhpZzFHZ3ZXbEdXbG5KX1V5SzhjS00?oc=5",
+      "medio": "Bloomberg Línea",
+      "publicado": "2025-08-11T07:00:00.000Z"
+    },
+    {
+      "titulo": "¿Quiénes son los candidatos presidenciales de Bolivia en 2025?: perfiles y sus propuestas clave - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd09sLVRaaHlXeWdpeEFpZ2dzX1BNZGh4amVlUWxfU3NUNWNpZzlkNmd3Z2E1endNLXMtbzZ3Skk1cE1MM3ZjcDBEbHdYQ3NqZml3X0hCYzdBdEZBb3dOQzVMeVNrV2NTUU9LWjRMOXJISVh1LV9WLUo3SWExenBnanVnZjk3enRwRk4wdGdtVjVCWjM5VXpiNE9NbVpHbEZQ?oc=5",
+      "medio": "Yahoo",
+      "publicado": "2025-08-09T07:00:00.000Z"
+    },
+    {
+      "titulo": "Mandatario de Bolivia no irá a la reelección e insta a Evo a no insistir con su candidatura presidencial - El Periodista",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTVdXYkgyVFh3WGh5M3NTY0NGX0NHR1BUM29sbFF1bTdMNXZraVFYWUItVlBkU2ZMZWRsVVBTYkNvcU5xOEQ2X0UteG1DdzA5cW1hQ3J0d3RiZWN3eFNyenRhc3MtX2k1c3hKTHJ5SDFXOW5ObWwzTUVDZ1FHUnVjNk1zdWhCMnlZLW1jN0lRZlZXMWFVTDBsaEpySDF3dnd2TUdnNXk2TldIdE5LSU5OTHJtMWhxV1NrRzZkb3NKLVBHNUhSTktDcVpDaFp3a3NSd3FVWExOVUQ?oc=5",
+      "medio": "El Periodista",
+      "publicado": "2025-08-08T07:00:00.000Z"
+    },
+    {
+      "titulo": "Es falso este video de Javier Milei en el que demuestra su apoyo a la candidatura presidencial de Jaime Dunn en Bolivia - Chequeado",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVUs5RTh2YzJtWHlFampqQmNHWnRiWDdtY1NScWg5Q1NXcVZHelQ3Mnl3T04wdzBLRXFQTVBTOGJpQUxIZzhIc0E4SmpZN291UnVGb3dhNjJKYkZmSDBEbFdoS2ZfM2RNNjdhRFNGS1hwNUNmWEN0OTl4X3dMYzJWY01QTTNkV2dUNnl0MENSdWNzLW53Mll4aWVWUUJRTlJKMEp1cUNaQlMxc1F2aUlJZHRYdXl4ZUZhZU8wUnhuQWVhWF9BaE1uMnpsSGZaNEJxd3ZkdU92Q21jQ043Sk1XTEdqX2ZUeVB1WDNyTzB3?oc=5",
+      "medio": "Chequeado",
+      "publicado": "2025-07-16T07:00:00.000Z"
+    },
+    {
+      "titulo": "El TSE de Bolivia no habilitó la candidatura presidencial de Jaime Dunn - EFE Verifica",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnRVTzhXY0VJQzNLRWJDTDlWOWQ3ODFRYTh0QnVCbHY0dWpmMWpvcF9Cd3lPdm01MXlQcS1HLUpSRWVLc0hvQzZDYVVJcFo1RE5HeUZSMklxOWppdXZPTjFGejVNcTg0a1NQMzVpR0FnRGVPVXFWNTJvLUxzejVod3BBNmxIQ3ptaU5LeVozTWxCcTBPRVc5NEdHSTFBdi1hbVVPcE81NjM?oc=5",
+      "medio": "EFE Verifica",
+      "publicado": "2025-07-11T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia: inhabilitan a candidato presidencial Jaime Dunn de Nueva Generación Patriótica - teleSUR",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybld6RFRDRGx0LW5mTkFzYmthWDI3OXdRVzF0a3FQalp2cWZnMzlxU1plMGVfbm9NMDd4Ul9QZ2tLenp2cjdDYjV3Ql9tNk5RM1poU08zQ3hRZEh0T2cxbm9OWGhESUw1elFhRVdVVVkxRFFxcXc?oc=5",
+      "medio": "teleSUR",
+      "publicado": "2025-07-09T07:00:00.000Z"
+    },
+    {
+      "titulo": "Autoridad electoral de Bolivia ratifica que Evo Morales no es candidato presidencial - Tvn Panamá",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFpKaFVRQnNycy1HRnVUc1dPWHRGb1Rod2JxdWxTd2ZQbWZtNC1tMVhrRXF4ckNUenBaTTJJa0VHcFVjQWVWUWlBaW0xeDVPMkY1MUNCRVEwMDItZDdSeUNnekVSTURhaUhBZmx6ZjMxbmNNOXhnUmRoZFd5RW13czVaU3UzSVFzejV4ZTR3U1BPMnNoNDRid1VfTEFZNmw5bExfR3I3WkLSAa4BQVVfeXFMTlJHR2kyZ2haU2RUcWUzT1FTNWN2aWZ2WF9DYmppWjh3S1lQSkpJSGJjc19pZHREcFZQN2RBWERTc1VQcVV3WXVCOGl1SnUwdHl6aWtiZjZIRzNaazRJdU8wdDNLWEUwZ0x0SS05ckkxM2RyQVNvOF9RQjhLT0xSWlJaNkFjeHRsM1FhMG1QVHpxb3lfOWRhZkNzcm5kQjdkNmtVU2NQZXdLc0dOazl3?oc=5",
+      "medio": "Tvn Panamá",
+      "publicado": "2025-07-08T07:00:00.000Z"
+    },
+    {
+      "titulo": "Samuel Doria Medina, candidato a presidente de Bolivia: “En los últimos 20 años se ha cohabitado con el narcotráfico” - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbk1HVm4yX1E2YXpocXVQbTYzM2VvMlgzN3JvODV3dFJYWGpyeEJRdkpScWZ1cVBmS3lTd0tjc3paLVlfR2ZTQjVDdTBPemlGc2RxYUc4R1Bob1IwZTl4ZzFwUG1JZGRQZUIyTVdidE9ZYk45T1Z3TFZDUTJHMUJ2V08zVlFyekNTb1kxclBEbWdCWmNhMU9PU2VHb2xoRFhoeGREdG5adk1RUTVtaFNTU0FWYVV1X1I5QTBFaUYxMldxR2tURjJ3Q1FVSmVfaEZoOUp1ZHBkRXd4Q3RFckU5cjFVWUY1b0xGSy1NTm9RclNQaDFDbGNVZjhBTENlejlIZTVSeEtfM3F5XzZoUFHSAagCQVVfeXFMTVdzNTh4ZDQzMmlZaklBUWU5T1p3NmpuMnp5RmVaSkdpYThQZmZuQWFreC14U0t2RkNfb1hMREhrSnFuakJHTERyZ2NvZFV0Y1RTMENnczItV1FPcUFLQXJKdDA5bTd3TnBFU1hCdGhLc0kxOFpQOFNoZ21pallrUVhPT3I5cXhyMHBKMldnZ2JQMlBkZExSTGtFWUpabDA3bjloYTNNakNyWURjR0N0NXNvWm5BUloyRjNoQURZdGVmRHNTaUpma21YQTlMM0l0SUhYMjlfYklyUERCRVg1N0x2dkd0UVhaMjk3SGRMTnB4cUZOVE9vRVZ5T1JPMUJvcHhyQktHVk1QTXl4eC1KTi1IMXE3b1QyZ3RTdE9ucHU4Q19Dd21McWo?oc=5",
+      "medio": "Infobae",
+      "publicado": "2025-06-29T07:00:00.000Z"
+    },
+    {
+      "titulo": "En vilo candidatura presidencial en Bolivia de aspirante ultraliberal - Prensa Latina",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQenFyaWp4NWs1aFdGVEVjZEdJN1RrbTJLd1FwbUJHN3ByWGNWbHlYakNGa0t2dkYtbEt0ZnJPMmx0ZDh3Q3FwWndRblV4WkhBbE5rVFo2bXlveEtKWEN2cUs3MUJab1BxVDJHUkNmTFM5ckNuWXA5X0dVd0R2WU1naXRhdlZNUV9vRlFkZzdEVU1OTmtfaE92ekhhclhGampLWFBqVWRScEJmcUV6Qksw?oc=5",
+      "medio": "Prensa Latina",
+      "publicado": "2025-06-27T07:00:00.000Z"
+    },
+    {
+      "titulo": "JAIME DUNN OBTIENE SOLVENCIA FISCAL Y CONFIRMA SU CANDIDATURA PRESIDENCIAL - El Alteño",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTNKXzJPeUFzNkRMS1RidzB3anpJMGR6X0JtTVFHVXp1OUpPRXRwODNDSHU3ak9ETkNTQUQ2OU1rZHEyRGVYVEhMVW03V29aWUJCa0dscmQ1UW1sWGRKNnN5Tjg5ZGI5VnVBUnZrOXJPNmhPU0dpVGRMVm1hMFhOZmtaQ3dxaWE3dGRTbVpXTnBKVU1kVklHdFlaR1ZCTFdJbDF4alh1amlJbGFvZ0RkR05nQlNzX05CaW0yMWJBYnFaRXlNVUkyRQ?oc=5",
+      "medio": "El Alteño",
+      "publicado": "2025-06-25T07:00:00.000Z"
+    },
+    {
+      "titulo": "Quién es Andrónico Rodríguez, el joven candidato a presidente que emerge de la fracturada izquierda boliviana - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YN3R3ZGpKM1R5U2w2ZDBycllUdFBWQnczQ1ExN05DdERsdUZQNFJpUmdLRmY5RFRMdmFEWlZBeWw4Ykt2eDhiRllCeUROcHgzNlRZbTh4N0JOTmvSAWBBVV95cUxQYVJuazN5WnA3aEVVQ1RILWN1LW1lc0FpUUhOQ21sSFpNSkY4WDl0UTNod0lXUEl4cWt2UUxYSXZaMFUwN0ZOaENPV3kwcnhzYllGV2E0VGp2SDlGeW5qWGY?oc=5",
+      "medio": "BBC",
+      "publicado": "2025-06-12T07:00:00.000Z"
+    },
+    {
+      "titulo": "Quién es Andrónico Rodríguez, el candidato a presidente que emerge de la fracturada izquierda boliviana - El Deber",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNckY2OV9yNHZsUkZsdG9lcXhzTnNESl9Nc0hScFViYl9JME9OeHVCekdvbGFpTEpoRXcwNDRDUVBHYm1XbjdwdjhSSUxQR25aejlHM0Rsbll2VnJqVHNLVDc3NmN0clhMamdRZkMxQkpjaXpCcXkxMWdoTmxzcHVDanAyY29rYUUyYWRqcERQRC04VENiYW4tbnotU3F0Vkt2NFM5V1hRekxmbi1ENElwU1o0OEFGYkhtR1hJc0RIT05JbmxtMlVNSUd4d3JJS01H?oc=5",
+      "medio": "El Deber",
+      "publicado": "2025-06-12T07:00:00.000Z"
+    },
+    {
+      "titulo": "Inscriben en Bolivia candidatura presidencial de Andrónico Rodríguez - Prensa Latina",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWRjYk1CZVRzQ2FweTIwZHZfZnk2OXFhbTU1WjdqRWFmMzZGbldrQXVLUDBPNXdOR1ZIQk5FN01UNGhwN01rU25lSTV0ZDNjVVZPbi1kRXF6TXJrd3kyQUl4M09vVFZYMmg3YXNTTmUxeDRBdXJTY0RRX3gtVHVzWDhESXFfVFNWb0FrVEZIZEpxZ2NiREhFT3pPRUZ0ZkplQ3RIeXBJajV0UjU0b0E?oc=5",
+      "medio": "Prensa Latina",
+      "publicado": "2025-06-06T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia: anuncian marchas por aplazamiento judicial a la candidatura presidencial de Andrónico Rodríguez - Diario La Hora",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOenhHNUYwaV8yVHRKcUpxMmRnQ3ZDZUR0el84dFlOTnNFV05QUGVubUVYNUY3ZFZPRXFncVZkM1lPeVduVjY5T2ozVmxvZGx3TGpEV3hzaGpxTzRfQkI4MFBWci1HYkEzcTgzNDFnaXc5eHJubDB6UDdNTFU2NUVCRVB3NkhWSzJYZmVlaUpWUkQ0eEZpaUtSYnlqTUVuRDMtVzVubGFRRTZIV2EyczJfUnFNc241c0VIejQ2ODlNeXFKdkZqTEdoWkQ4LVdrQ3I2V3c5ZGpCcDhpeVFYWXJyaG9CZ1hFMk1yLUE?oc=5",
+      "medio": "Diario La Hora",
+      "publicado": "2025-05-23T07:00:00.000Z"
+    },
+    {
+      "titulo": "Jaime Dunn no logró inscribir su candidatura presidencial por falta de solvencia fiscal - La Patria Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazB5Uzd6dnJTY3R1VDhyck0ybktwOTVXRlY0MldEUXBlcnFhNkNPa18xRlhRaWl4TFhLT1NheTVzZlk2ZW5vd3ltYW9HX29kLVZIdEZ1eUVLaTZOamRpcUE1Z1Y5VFhtV0J4X1l3azdwekZOOU9oOFNIUVZKaWRMbDh3MzM4aGIydVVtOEVPUnRvMlNZX1RYUWNrM0dNZ09JWld6d1VQTjJuT0ItaGViSnFPZHBtZnVEcjRN?oc=5",
+      "medio": "La Patria Bolivia",
+      "publicado": "2025-05-20T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales no inscribió su candidatura presidencial - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakdRVnZUYnNCWW5kZGRYR2RwN2hiNzZMTklqWEJCTWtqbnQ0c1U1TzVpLWllYUNOUmVLcERNNjNjb0tfVjhkenZ3cDVBMnlWUV82RWFlMGFRSklwbmg2SF96QUFIWG9yVDZGMV9iU1NpM2NlRGIwZTlSTEw2b3VEOTRfbkhSTUxtNE1DcExHNV9IdzdrOGFjNGlKRTBoZDA?oc=5",
+      "medio": "La Nación",
+      "publicado": "2025-05-20T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales no será candidato a presidente en Bolivia - 9 Digital",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZW1SOE1JTUNNc3lzM2VDTUZIOUJIUU5WLTlGRThDMnE5SkdEeUdfNk1YdlkyVDlWYjZfM29maW42dGdURGV1QUFuS0RQbm5UU3NyOUhnRTU4OXVJZFpuWTBrQ2dsNDVBVzJiS044SF9DNVRJUGdvSFF1ZlpDUy1IZUpwSWo?oc=5",
+      "medio": "9 Digital",
+      "publicado": "2025-05-20T07:00:00.000Z"
+    },
+    {
+      "titulo": "Estos son los 9 candidatos habilitados hasta el momento para las elecciones en Bolivia - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGplUEoyaTRjSzdFcmRwcGxLRExtQWI2MzNycnp3aG9rcWxodEZQR2trSTNIcGdxS2VUS0FwRzlnYy1XVmRLc09qZ3o0UWRIclV0N1NxOUZMTFA5bDAtd3FHLW5zcjlkY25yZ0lkMnFpWDVMTUNXODRnYWFlVEtuTlpJVW9tOW5idnVRWVNJYnBYdThzSlN5WTZNajRsTkZBYTZmSVJ3d3NMUUJ5LW82UlFZeUtRbWhjdVN0U1VTX0F1LTR4VkNUTnJPMksydGptQjhPWW1wamVXdVJIR2fSAfgBQVVfeXFMT0tVd1NncUVsRDBRSXJoOS1hS2ZodmhVR09HSUIxakR0aE14Z2lfNTJrUVdBOEotMXd2OUVNNlUtelBscGRJVS1FNWlzZVdTU2Zqdl83dlo5LWc3UDJxWXdCaDdqUTF5VHhza084VS1Fd3VGWC04cE93RWhKVHk4SXdoLWxkd2VuWEhqVTJlWEJlTHM3NHJzOGxHLUhlbmZtaEhIdmFVLWo3OGdFSjg1UW9hSGZZZG53WDEwNVRnS0xhU08zMjZ4eXE2eHh6Qmp0Tlh0Z0UyUlh0dXdwODlUaWZPZGxHS1Q5NUsyWjJHeEM5SzNxNTB6djk?oc=5",
+      "medio": "Infobae",
+      "publicado": "2025-05-20T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales recurre a un partido inhabilitado para registrar su candidatura presidencial - jornada.com.bo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmdOSWxXTmV5Slhhc1VZVUp2d3Y2SzJTc1BTdEcxdHV6cFVOczBPbFZnT1JjTU9LNnkyVm5lWHo4M0VjaFBBLU54MFd0UDItOEVkdWlackpTckxEUUs0bWIwV2dWakJfSEhNSGZYLW5qUHk1aTMySW5zeUxzTUxpMERfS1N3a1owcWp3OGh0UndpRzIxWlJrcFRKVzlHVDJHZnFUbU9hQTVDVFZaSnA5a0ZR?oc=5",
+      "medio": "jornada.com.bo",
+      "publicado": "2025-05-19T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia: ministro Castillo será candidato presidencial del oficialismo - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRE5FejdVaURlWFJ6ZGlEMGJGdzNoaG1CcldfWG55eFNlVmVQUHd3ZGFYbE1LNWZlLU9XeDlwaUhXZWw3a3lzUUJmdVBrdnZGR1NCT0ozYzA5d01QaXZIVHZHMW90MjN1blJ4UE1sd0NHRHB3RFV2cC1pN25KNVNYdUNmNF8xVU5VdHEydWQ0blJQdGM4bUhEYlVyNUJyNW1iUnladFVQMGtIS2xJSF9RT0UxbTZOdw?oc=5",
+      "medio": "La Nación",
+      "publicado": "2025-05-18T07:00:00.000Z"
+    },
+    {
+      "titulo": "Bolivia: MAS elige como candidato al ministro de Gobernación - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjRJcVVUVFM2dHR1RHlhNHhXMmNnVXRJYVZOdjRRVWltN09uVDZtN0N1TThGUHlzdldnakt6TG5wQkxxUUswSVJkeU01NzlpZWt6ZEY4SVZQMXdRa0VQUFZxNWhMZVBoeXZBeHVkb2FIQzBsREFmNElUUjViQ2Y3RURZeEVxZkVZNXN0X19mdUh0cHc3TUtqZ3FyUXBpQdIBngFBVV95cUxNQXA5Y2gzMC11RUg2MVZ1LUkwS1BEakowbGhqNzlfaGg0Y05xcFBJQXBfNVR0WVNfeTh0cHhFaGdMeGM0c0JVeS1vTG1MalRhOFdRbUdnSWV1RG1NbXNpcE9DM3REOEV3YVVpWHotMU5McjJmUTRHQXNwR2t3anhBWmR3TlFYLVJvUm45eEFNMW51aC1sMllubzVLZGpXUQ?oc=5",
+      "medio": "DW.com",
+      "publicado": "2025-05-17T07:00:00.000Z"
+    },
+    {
+      "titulo": "Oficialista MAS designa a ministro de Gobierno como candidato presidencial en Bolivia - La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbHhXeGhGQm1fZXNyUGlqVFc1RWp4X2lheTZoT055RVl4eUFjakc1S1lzUUh4dnNJZG1MRDE1VjMyZnR3UmpmSFJ2QmVJcy1CNW8yUGgySWJvR3R4SFdhOGZsZG5BYVl3TUwySVc0bmFxbWRUSzd4VlQ2RWg3RFdNbzE1NkdVcGhOWDQzT3BJY1pSbFhHdGRVcndfVEtSWjJyM0ZkMi13TDU4MXp4UUJaQVJHeXVZUzhoa25YUVVQaXFDSF8z0gHmAUFVX3lxTE5uckw3bDJPS0tBdkJoNXBncy1CcVJpZDczdnR1clNkcUY3Y0ZuSG1qRGtpeWtMRlNpZXcxd3NWdUpmei1VWW54UkZnRDNzQjM2bDc1eHprSEd6Y0NKMXZSLXFxOWxCWFlXcHV3dUN6NS1yNUlxRGhwaEtuc1UyMXVnQ0ppbzBuYmJZN19WMy13Y0RiY2pWVm93eldCUHF2Y0llbWMtWldmMkRhOG45WWI2TUctanBJSk1pSmJjcVBIZ09OUnJZM3Y5bzJ5U3hHSVhDSVZXZjdrdkJmNHdhU0l6djRUc1lR?oc=5",
+      "medio": "La Tercera",
+      "publicado": "2025-05-16T07:00:00.000Z"
+    },
+    {
+      "titulo": "Seguidores de Evo Morales iniciaron una caravana hacia La Paz para presionar por su candidatura presidencial - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNk1ha2hOS2tZdEI1cXFyYWRwX3RSZW9rU2dBel92a3cyT3M0UTF6MmdkbUpRODgwMi1ZYlFqZ3hnakFtbWM2b003alRNM1o5ZmdhVVpEeWlYMXZVYThULU9OR1BHcUh3TFNLenJFQmR0UkwtMVl3dk5IU2RkNFZaLXJ2V1UxZXUxaEljY2xIREZaUDhiajRZcWw0d1lQSjNzeDFqS3R1S3Jzdl8zZWFpQmxpam5raFo3WUNXUHd3bW5CQm9Gd0xLSEdCTnE2Zy1YTXJXOHBINUVfOWhJd2tSWUp5VlJuZUd6emVjSjk1U1prVm5ndnM2NEdiSdIBlgJBVV95cUxQNThkNFJCVmo0b3FOMkpFdUhtVmpDU25aeERGVkZYSVRpOUlXLW5uMlltVlk2bDdMQVYxZmxiNWd2MjhEVl80TUpDQURhVDdGMW1Cb0xiM1dZR2prWFdOeWZYSnJ5MEVKSHZWV2RQdVczTkx5VDJFYmNRRFowY1phUkFzTkxBNmpkSGN2YmhrZFVfajEtSzRHV1RSd0dsY2xwZXBHbDRuSU9mY2tfZWhWcDhzcUsxaE9KMTkzc3NKanF5YnljdmtKVWtKbUxXX1dRejlTUmFTR0c0TWFTVVgwS1JQWWs1cGN4UlZuNEhiTE83SkxoWGRFd0kydm44RW9kXzBSUWRpZHpmVmx3ZmU4Ull0Z0c2QQ?oc=5",
+      "medio": "Infobae",
+      "publicado": "2025-05-15T07:00:00.000Z"
+    },
+    {
+      "titulo": "Morales rechaza renunciar a su pelea por la candidatura presidencial para las elecciones en Bolivia - Independent en Español",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUGtfWXY5N21BYmVzSmdjTmthVUdSc2VCQ0Z3US1zYW5ES0xMMk5CSnc3QkFCS1Zoa1FUMEdoa1oyS2xTZlRvZFludzdCZjV4V1o5WWZ2UUxJZnZxQUdESmhlV2xURG8tZ3BkXzhnYVhqbHFFRV9qcjFJTXQ0Nl81QTZZdjd0bTRwSDhHRXRGOWdPYXMzZjRsMEFfbzYzNU5zUGExTHNTRVdaSjJ0UFI2UklUMmhsNElicFM2MlV5Wlg2Q2FxT05aMlpJaFllUXVpSHRJRXpqblpJWXAyVGJwTUJ0T1FRSGJacXlxZHBNd0hQeXhJUzYzaDItVGhBZGVHR1E?oc=5",
+      "medio": "Independent en Español",
+      "publicado": "2025-05-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales se niega a declinar a su candidatura presidencial en Bolivia - El Informador Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2FValhaZFd4c2xKTzBHN21DdUpfcUZDSWx2dXAtc0EwZVNJMjFna1dxdko0UTYySnk5NjB6ajJiU2dCb29nMmQxa3ktZ0JMXzFadmRjeEFSM3BQeFRSNUVrNjlSUE41a0lhSmNqQzBIdHN6d0NnZFpKQkYycUxRcFhvZXR2TFZSZHA2SmVPU1ZDZExRb3JxSThReWZOOWdOdTdQaWV1cWxGSEVHMHdBaW93TkpoNVNiVkoyVlJ3?oc=5",
+      "medio": "El Informador Venezuela",
+      "publicado": "2025-05-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Morales rechaza renunciar a su pelea por la candidatura presidencial para las elecciones en Bolivia - América TeVé",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFV3d3lFc0dQZ1RTcHZDeHJhZ0VEcXN3X2dZOWRTS0YyWUtvdW91RTVsaXRXanNMZ2xiWWkyRlRhcDlnN3FCR3UtWUU0cEEtTDZJbURSS2kxZjAwWVNXbjhJbmVFSk8tamdnWmE2VWdvdllLcWx5aUt0ZlI2QVN3QUdIOEYycnlSWm94dXhiWHkyaUNMSlpsSU92eHFiSG1lVVZZbmhBRFhpb2hRYWU1dGdMcnFqWVlZUzJ5emRsT1lwSFlJZGpR0gHMAUFVX3lxTE9ERVlyMUhPN1pkMi1SU2ZyOGljYW8zLUdCdlNBVEJ4TGtod1JsbUlWVjJHWWgzUHh0UUM2VGRxNUVRQm5YaG9MeGtRQ2VNRUZPUGdvaG9Hc2JYdEtmV2RCNUJtaDYxSFM5Y3otWkhZMTBDTk5vRmZKVlcyOGluVUlkZE40eDFLZWlOalhNVURRR0xYNFlyakg2ektGV1lwMllDcmxGZVAwVW80bks0c1JSWF9aZ2lLaW1menFkV21IM0h0M050T01BTmxGSA?oc=5",
+      "medio": "América TeVé",
+      "publicado": "2025-05-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Luis Arce declina su candidatura a la reelección en Bolivia y llama a Evo Morales a hacer lo mismo - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb2ZDUFN4MkZ3cEZ0d1pfNjZ2aGRCWjJ2UUtSZ2tOekwwU25iSVB6alVpSEM2NnBnYUg1XzByUHhwTWJaYmNMNXFvVXhpbVpnNlM4SVdjTmF0RUg4M3pBN0xoa2p1anFjNUFFQkZpM1Z5WllEU2ZJMGhzQjlSdVFxdVpteXZzTmlDa1R3bUNFVTBHSXVXUHZnMHltbVVVNkR0cWVGWDhyYzJ1dUFlYjRXNk5IaVNadVcwbXFaSEJINEtRdnhtWDVMMFAzbXN1dTlKd2xvMFMwM1hPbW54TGoya0FGQXZwZkVYY01pTmpSc0pVQQ?oc=5",
+      "medio": "France 24",
+      "publicado": "2025-05-14T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales alista una marcha para inscribir su candidatura presidencial en Bolivia - expreso.ec",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTZiVWdxanUzZHcxSEdYRkUxRnF0bkU0dmVoaEFhVFdoTks4OWNpNUVURzRwZ3pRLTlYd0RRenVRNjRmamxpdUJkOFNEemFDdkNlODh6aEs2dTRwNk5maGFMb1BtaXVjX2tvVUlwbGRZUExJeTBPSWluX0tiRlJ4U09CdVZ1Mk1UYWR5cUw2cG0xTUVOeG94a2tuWDk4SGhwUDBhWXpnNl9DM0xKRVpkeGFHeFhqdGlxdDk1dg?oc=5",
+      "medio": "expreso.ec",
+      "publicado": "2025-05-11T07:00:00.000Z"
+    },
+    {
+      "titulo": "Quién es Andrónico Rodríguez, el joven candidato a presidente de Bolivia que enfurece a Evo Morales - Primicias",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVGNVdEVwY1diSDcwYkZRMVUwX3ljdEt5WEYwZ2llLWZOMk5fZ2c0WTV4aXFIV2JEbVlIUUk5WDNtYnhNR1VCa0RHYndYRmtac1BPYmJzQVpPcmZtRTl1ZmRldzE5WWEtQkhkc1hUUjlYRDRwQzRjQ0xBcDBBTDE3VVFyWXdtbkVfSlh0aTRpMTd4TTVPdEhxdGpOM013OFluWEx5OXJ4aFo2QQ?oc=5",
+      "medio": "Primicias",
+      "publicado": "2025-05-11T07:00:00.000Z"
+    },
+    {
+      "titulo": "Presidente del Senado de Bolivia rompe con Evo Morales y lanza candidatura presidencial - SWI swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUd3SEJPMEJXRnRPX1FxakVESHRxekd3dG1NemNRaDUtaDFlaDdOV3ZsM2ZCNDlpMVVuNnNlWHlrZDZSckM2MlNoN2Nnd2NwcmIwTnJ1OG1MdDVpSHRSUFhlazVVZ3l0c1JFSzZQRkFZb3JXX2NwUkxBRXlpWXIwbnNlUkFXaG5idC1ySjNvQWs4d2UtRzR5SGI1U293ZlZmQjZLVHFqN1NnUXdWWVQ4TDNyQmJXVlpMa204VURFeGp1d3c?oc=5",
+      "medio": "SWI swissinfo.ch",
+      "publicado": "2025-05-03T07:00:00.000Z"
+    },
+    {
+      "titulo": "Presidente del Senado de Bolivia rompe con Evo Morales y lanza candidatura presidencial - Tvn Panamá",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVFJoejN6TGxwdkVucFpfaGdmdjN6eU0wdXBPQnhWQzIzcXRzcno2d2oyNktkdUFsQjRLU0ZJTEVQdHJoTUNCbm8xZkZIZjJ1dUVVTjFHZDctSEN4M0FvQXZjbVlzX21yY1lqRzV5X2xSSFJmUFdxNFZWemFPZ1IyWi1vV28wcDlCX2VMaE8wYmpxSnVMTTVxVGQ5V0ExeGJHUzJrRFJEbERtWWduWTFaelM2cm0xOTQ40gG-AUFVX3lxTE55ellVdXpEbWk2MHI5Q2ppNjNVRk1VUGNlX1BRbjBHRUFJY3IwbDVVNm1qS1A2M3JkTUhTWWFzQk5ELTltSXdoVU5ndkNEemRZVllEbDVyWjZ1WmdMRTlWQ0NRZk52UjVjQ3NIbENuNldOSi1kc1V2U3dUVGhId2g1UnE4blRwYUFSZXBvUVZjcms0VlIzcjZSajE3TENEWTItcXBVRmh3WmdEWlVTRGFLWlp1dDh5THFIc0ZUU2c?oc=5",
+      "medio": "Tvn Panamá",
+      "publicado": "2025-05-03T07:00:00.000Z"
+    },
+    {
+      "titulo": "El MNR no anunció a Evo Morales como su candidato - Bolivia Verifica",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzd4OVJHMGp0aThRT191aUhpOFU1UU5ESjZzRmRmZ2ZVRS1yTC1GeEgwUnhhYVBsMUxTUHNST1VTbXdjZmtNRm5paGtkTUhnaTFadHVDODV2TUdlS2Rid2FzZlFDejE1SmpvN2lRZFQ1SGZZVFA3U2pWTkNLS2xhd2h1aw?oc=5",
+      "medio": "Bolivia Verifica",
+      "publicado": "2025-04-24T07:00:00.000Z"
+    },
+    {
+      "titulo": "Rodrigo Paz anuncia su candidatura presidencial - El Diario - Bolivia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWV9ROVZRZF8xTmt0TDBaNkZDWXp1dFEybE9xXzBncjdzSHI0ZnRSZklBdFN1WnR5dWgxUGM5Sl9QU0pRRlJuT0hwbmFaRURyOUtjYmt4RzFtUXpqVnpsQjlTYkthUkRtTWR0am9oLTYtZjdLLXFLSXllNGVOcjgzNzNWSWRPQTF1bFJHMFJVU3JpaUpEaFE?oc=5",
+      "medio": "El Diario - Bolivia",
+      "publicado": "2025-04-23T07:00:00.000Z"
+    },
+    {
+      "titulo": "Evo Morales vuelve a proclamarse candidato presidencial de Bolivia - Globovisión",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnUzMVB5RGI3VHRpT3UxVmlKTzRvWFRiaTRQVzdoY1FTdWwwbnB3WWNHNjRWNnJuU0xwa3FKc0thOEJJU2hRM2Z2aGw1SElybzQ1a1FGNkJVcTFENEE0a2hOVVgtTTJ3Ykllc2lNMjBSRTZ1SzVURkw0T2hBSDVEUUdtS29GYXVpTEdhNFd3YWo5ZGtxczlZRVpoVkEtUGN0Q0Q3YWI5akR6cnRLdEMydW53dEo?oc=5",
+      "medio": "Globovisión",
+      "publicado": "2025-04-20T07:00:00.000Z"
+    }
+  ]
+}

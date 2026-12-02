@@ -1,0 +1,11 @@
+patron,reemplazo,motivo
+ſ,s,OCR: s larga histórica
+ﬁ,fi,OCR: ligadura
+ﬂ,fl,OCR: ligadura
+[‘’],',Comillas tipográficas
+[“”«»],"""",Comillas tipográficas
+(?i)\bxefe\b,jefe,Ortografía histórica
+(?i)\bjeneral\b,general,Ortografía histórica
+(?i)\bexército\b,ejército,Ortografía histórica
+(?i)\bindíjena,indígena,Ortografía histórica
+(?i)\bgobierno\s+jeneral\b,gobierno general,Ortografía histórica

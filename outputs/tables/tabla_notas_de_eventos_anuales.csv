@@ -1,0 +1,79 @@
+id_evento,anio,nota,archivo_fuente
+781,1825,Fundación de la República; declaración de independencia el 6 de agosto.,serie_anual_Bolivia_1825_1925.csv
+782,1826,Constitución bolivariana y organización inicial del Estado.,serie_anual_Bolivia_1825_1925.csv
+783,1828,"Crisis fundacional, intervención peruana y gobiernos interinos.",serie_anual_Bolivia_1825_1925.csv
+784,1829,Santa Cruz asume; comienza etapa de consolidación.,serie_anual_Bolivia_1825_1925.csv
+785,1831,Constitución de 1831; creación de la Universidad Mayor de San Andrés.,serie_anual_Bolivia_1825_1925.csv
+786,1832,Creación de la Universidad Mayor de San Simón.,serie_anual_Bolivia_1825_1925.csv
+787,1834,Constitución durante el gobierno de Santa Cruz.,serie_anual_Bolivia_1825_1925.csv
+788,1836,Confederación Perú-Boliviana.,serie_anual_Bolivia_1825_1925.csv
+789,1839,Fin de la Confederación tras derrota en Yungay.,serie_anual_Bolivia_1825_1925.csv
+790,1841,Batalla de Ingavi; consolidación de Ballivián.,serie_anual_Bolivia_1825_1925.csv
+791,1847,Crisis de sucesión y mandatos breves.,serie_anual_Bolivia_1825_1925.csv
+792,1848,Cambio de poder y ascenso de Belzu.,serie_anual_Bolivia_1825_1925.csv
+793,1857,Ascenso de Linares.,serie_anual_Bolivia_1825_1925.csv
+794,1861,Junta y transición hacia Achá.,serie_anual_Bolivia_1825_1925.csv
+795,1864,Golpe y ascenso de Melgarejo.,serie_anual_Bolivia_1825_1925.csv
+796,1871,Caída de Melgarejo; ascenso de Morales.,serie_anual_Bolivia_1825_1925.csv
+797,1872,Muerte de Morales durante el ejercicio; sucesión constitucional.,serie_anual_Bolivia_1825_1925.csv
+798,1873,Gobierno de Adolfo Ballivián.,serie_anual_Bolivia_1825_1925.csv
+799,1874,Segundo gobierno de Tomás Frías.,serie_anual_Bolivia_1825_1925.csv
+800,1876,Golpe y ascenso de Daza.,serie_anual_Bolivia_1825_1925.csv
+801,1879,"Guerra del Pacífico; crisis territorial, militar y política.",serie_anual_Bolivia_1825_1925.csv
+802,1880,Campero asume durante guerra/posguerra.,serie_anual_Bolivia_1825_1925.csv
+803,1884,"Posguerra, reconstrucción y transición conservadora.",serie_anual_Bolivia_1825_1925.csv
+804,1888,Ascenso de Arce; ferrocarriles y modernización.,serie_anual_Bolivia_1825_1925.csv
+805,1892,Gobierno de Baptista.,serie_anual_Bolivia_1825_1925.csv
+806,1896,Fernández Alonso; tensiones regionales.,serie_anual_Bolivia_1825_1925.csv
+807,1898,Ley de radicatoria y escalada federal.,serie_anual_Bolivia_1825_1925.csv
+808,1899,"Guerra Federal, junta transitoria y victoria liberal.",serie_anual_Bolivia_1825_1925.csv
+809,1900,La Paz se consolida como sede de gobierno de facto.,serie_anual_Bolivia_1825_1925.csv
+810,1904,Montes; tratado con Chile y obras de infraestructura.,serie_anual_Bolivia_1825_1925.csv
+811,1909,Villazón; continuidad liberal.,serie_anual_Bolivia_1825_1925.csv
+812,1913,Segundo mandato de Montes.,serie_anual_Bolivia_1825_1925.csv
+813,1917,Gutiérrez Guerra; tramo final liberal.,serie_anual_Bolivia_1825_1925.csv
+814,1920,Golpe y junta; ruptura del ciclo liberal.,serie_anual_Bolivia_1825_1925.csv
+815,1921,Comienza el gobierno de Saavedra.,serie_anual_Bolivia_1825_1925.csv
+816,1925,Centenario; Saavedra sale en septiembre y Guzmán entra. | Transition at centenary; short provisional administration.,serie_anual_Bolivia_1825_1925.csv;serie_anual_Bolivia_1925_2026.csv
+817,1930,Republican Socialist period; economic pressures and political polarization. | Short collective transition after Siles. | Military-led transition and return to electoral politics.,serie_anual_Bolivia_1925_2026.csv
+818,1931,Military-led transition and return to electoral politics. | Chaco War; crisis of command and political legitimacy; removed during war.,serie_anual_Bolivia_1925_2026.csv
+819,1932,Chaco War; crisis of command and political legitimacy; removed during war.,serie_anual_Bolivia_1925_2026.csv
+820,1934,Chaco War; crisis of command and political legitimacy; removed during war. | Continuation of Chaco War and postwar crisis.,serie_anual_Bolivia_1925_2026.csv
+821,1935,Continuation of Chaco War and postwar crisis.,serie_anual_Bolivia_1925_2026.csv
+822,1936,Continuation of Chaco War and postwar crisis. | Military-social reformist period; state intervention and labor policies.,serie_anual_Bolivia_1925_2026.csv
+823,1937,"Military-social reformist period; state intervention and labor policies. | Nationalist reforms, constitutional/social measures, economic nationalism; death in office.",serie_anual_Bolivia_1925_2026.csv
+824,1939,"Nationalist reforms, constitutional/social measures, economic nationalism; death in office. | Transition to elections after Busch.",serie_anual_Bolivia_1925_2026.csv
+825,1943,"World War II context, mining/export economy, growing social tensions; coup. | MNR/RADEPA alliance; labor and indigenous reforms; violent overthrow.",serie_anual_Bolivia_1925_2026.csv
+826,1946,MNR/RADEPA alliance; labor and indigenous reforms; violent overthrow. | Very brief transition. | Transition and elections.,serie_anual_Bolivia_1925_2026.csv
+827,1947,Transition and elections. | Political conflict and instability; resignation.,serie_anual_Bolivia_1925_2026.csv
+828,1949,Political conflict and instability; resignation. | Conservative government; transition and election dispute.,serie_anual_Bolivia_1925_2026.csv
+829,1951,Conservative government; transition and election dispute. | Military government; overturned by Revolution of 1952.,serie_anual_Bolivia_1925_2026.csv
+830,1952,"Military government; overturned by Revolution of 1952. | National Revolution: universal suffrage, nationalization of mines, agrarian reform, education reforms.",serie_anual_Bolivia_1925_2026.csv
+831,1956,"National Revolution: universal suffrage, nationalization of mines, agrarian reform, education reforms. | Stabilization, inflation and fiscal adjustment within revolutionary regime.",serie_anual_Bolivia_1925_2026.csv
+832,1960,"Stabilization, inflation and fiscal adjustment within revolutionary regime. | Second MNR government; polarization and military intervention.",serie_anual_Bolivia_1925_2026.csv
+833,1964,Second MNR government; polarization and military intervention. | Military regime consolidation; rural alliance and labor conflict.,serie_anual_Bolivia_1925_2026.csv
+834,1965,"Military regime consolidation; rural alliance and labor conflict. | Military populism, rural pact, repression; death in helicopter crash.",serie_anual_Bolivia_1925_2026.csv
+835,1969,"Military populism, rural pact, repression; death in helicopter crash. | Short civilian succession; overthrown. | Nationalization of Gulf Oil, reformist military nationalism.",serie_anual_Bolivia_1925_2026.csv
+836,1970,"Nationalization of Gulf Oil, reformist military nationalism. | Popular assemblies, left coalition; military coup.",serie_anual_Bolivia_1925_2026.csv
+837,1971,"Popular assemblies, left coalition; military coup. | Authoritarian rule, repression, economic development/foreign debt; opening pressure.",serie_anual_Bolivia_1925_2026.csv
+838,1978,"Authoritarian rule, repression, economic development/foreign debt; opening pressure. | Election fraud crisis and short military administration. | Transition to elections and democratic opening.",serie_anual_Bolivia_1925_2026.csv
+839,1979,"Transition to elections and democratic opening. | Congressional interim; brief democratic crisis. | Short coup, resistance and withdrawal. | Transition amid economic crisis and military pressure.",serie_anual_Bolivia_1925_2026.csv
+840,1980,"Transition amid economic crisis and military pressure. | Dictatorship, human-rights violations, narco-state allegations; international isolation.",serie_anual_Bolivia_1925_2026.csv
+841,1981,"Dictatorship, human-rights violations, narco-state allegations; international isolation. | Military regime amid debt, social pressure and internal military divisions.",serie_anual_Bolivia_1925_2026.csv
+842,1982,"Military regime amid debt, social pressure and internal military divisions. | Facilitated transfer to elected government and restoration of democracy. | Democratic restoration; hyperinflation, coalition fragility, social conflict.",serie_anual_Bolivia_1925_2026.csv
+843,1985,"Democratic restoration; hyperinflation, coalition fragility, social conflict. | Economic stabilization (NEP), inflation reduction, structural adjustment.",serie_anual_Bolivia_1925_2026.csv
+844,1989,"Economic stabilization (NEP), inflation reduction, structural adjustment. | Coalition governance, market reforms and political accommodation.",serie_anual_Bolivia_1925_2026.csv
+845,1993,"Coalition governance, market reforms and political accommodation. | Capitalization, decentralization, constitutional and institutional reforms.",serie_anual_Bolivia_1925_2026.csv
+846,1997,"Capitalization, decentralization, constitutional and institutional reforms. | Anti-drug policy, social protests, illness and resignation.",serie_anual_Bolivia_1925_2026.csv
+847,2001,"Anti-drug policy, social protests, illness and resignation. | Completed term; economic and political crisis.",serie_anual_Bolivia_1925_2026.csv
+848,2002,"Completed term; economic and political crisis. | Gas conflict, protests, deaths and resignation.",serie_anual_Bolivia_1925_2026.csv
+849,2003,"Gas conflict, protests, deaths and resignation. | Political crisis, gas policy and resignation.",serie_anual_Bolivia_1925_2026.csv
+850,2005,"Political crisis, gas policy and resignation. | Neutral transition to elections.",serie_anual_Bolivia_1925_2026.csv
+851,2006,"Neutral transition to elections. | Constituent process, nationalization, commodity boom and social inclusion.",serie_anual_Bolivia_1925_2026.csv
+852,2009,"Constituent process, nationalization, commodity boom and social inclusion.",serie_anual_Bolivia_1925_2026.csv
+853,2010,"Constituent process, nationalization, commodity boom and social inclusion. | Growth during commodities cycle, infrastructure, expanded state role.",serie_anual_Bolivia_1925_2026.csv
+854,2015,"Growth during commodities cycle, infrastructure, expanded state role. | Referendum/reelection dispute, contested election, protests and resignation.",serie_anual_Bolivia_1925_2026.csv
+855,2019,"Referendum/reelection dispute, contested election, protests and resignation. | Transition, pandemic, political polarization and delayed elections.",serie_anual_Bolivia_1925_2026.csv
+856,2020,"Transition, pandemic, political polarization and delayed elections. | Post-pandemic recovery, fiscal/FX/fuel pressures, internal MAS conflict and economic crisis.",serie_anual_Bolivia_1925_2026.csv
+857,2025,"Recuperación posterior a la pandemia; presiones fiscales, cambiarias y de combustibles; conflicto interno del MAS y crisis económica. | Nuevo gobierno; a noviembre de 2026, los resultados aún son incompletos y no permiten atribuciones causales retrospectivas.",serie_anual_Bolivia_1925_2026.csv
+858,2026,"Nuevo gobierno; a noviembre de 2026, los resultados aún son incompletos y no permiten atribuciones causales retrospectivas.",serie_anual_Bolivia_1925_2026.csv

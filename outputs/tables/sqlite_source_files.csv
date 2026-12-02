@@ -1,0 +1,21 @@
+source_id,file_name,file_path,file_type,bytes,modified_at,ingested_at
+17,01_electoral_sucesion.csv,C:/anvorguesa/BSXXII/data_raw/01_electoral_sucesion.csv,csv,431,2026-11-28 13:17:54.617044,2026-11-28 17:18:00
+18,02_economia_fiscal.csv,C:/anvorguesa/BSXXII/data_raw/02_economia_fiscal.csv,csv,203,2026-11-28 13:17:54.64817,2026-11-28 17:18:00
+19,03_conflictividad_social.csv,C:/anvorguesa/BSXXII/data_raw/03_conflictividad_social.csv,csv,346,2026-11-28 13:17:54.703234,2026-11-28 17:18:00
+20,04_documentos_fuentes.csv,C:/anvorguesa/BSXXII/data_raw/04_documentos_fuentes.csv,csv,253,2026-11-28 13:17:54.729706,2026-11-28 17:18:00
+21,05_territorio_demografia.csv,C:/anvorguesa/BSXXII/data_raw/05_territorio_demografia.csv,csv,283,2026-11-28 13:17:54.790489,2026-11-28 17:18:00
+22,06_eventos_macroshock.csv,C:/anvorguesa/BSXXII/data_raw/06_eventos_macroshock.csv,csv,228,2026-11-28 13:17:54.815018,2026-11-28 17:18:00
+23,bolivia.docx,C:/anvorguesa/BSXXII/data_raw/bolivia.docx,docx,46368,2026-11-28 13:17:54.836235,2026-11-28 17:18:00
+24,Bolivia_Siglo_XXI.pdf,C:/anvorguesa/BSXXII/data_raw/Bolivia_Siglo_XXI.pdf,pdf,4176368,2026-11-28 13:17:54.980753,2026-11-28 17:18:00
+25,"Informe Presidentes de Bolivia, 1825–2026.docx","C:/anvorguesa/BSXXII/data_raw/Informe Presidentes de Bolivia, 1825–2026.docx",docx,40859,2026-11-25 09:22:49.857145,2026-11-28 17:18:00
+26,"Informe Presidentes de Bolivia, 1825#U20132026.docx","C:/anvorguesa/BSXXII/data_raw/Informe Presidentes de Bolivia, 1825#U20132026.docx",docx,40859,2026-11-25 09:22:49,2026-11-28 17:18:00
+27,Informe Presidentes de Bolivia_ 1825_2026.docx,C:/anvorguesa/BSXXII/data_raw/Informe Presidentes de Bolivia_ 1825_2026.docx,docx,40859,2026-11-28 13:17:55.189339,2026-11-28 17:18:00
+28,Informe Presidentes de Bolivia_ 1825_U20132026.docx,C:/anvorguesa/BSXXII/data_raw/Informe Presidentes de Bolivia_ 1825_U20132026.docx,docx,40859,2026-11-28 13:17:55.21409,2026-11-28 17:18:00
+29,Informe_complementario_datos_historicos_Bolivia(1).docx,C:/anvorguesa/BSXXII/data_raw/Informe_complementario_datos_historicos_Bolivia(1).docx,docx,42744,2026-11-28 13:17:55.239292,2026-11-28 17:18:00
+30,Informe_complementario_datos_historicos_Bolivia.docx,C:/anvorguesa/BSXXII/data_raw/Informe_complementario_datos_historicos_Bolivia.docx,docx,42744,2026-11-28 13:17:55.261702,2026-11-28 17:18:00
+31,Informe_series_tiempo_presidentes_Bolivia_1825_1925.docx,C:/anvorguesa/BSXXII/data_raw/Informe_series_tiempo_presidentes_Bolivia_1825_1925.docx,docx,167312,2026-11-28 13:17:55.29542,2026-11-28 17:18:00
+32,Informe_series_tiempo_presidentes_Bolivia_1925_2026.docx,C:/anvorguesa/BSXXII/data_raw/Informe_series_tiempo_presidentes_Bolivia_1925_2026.docx,docx,147044,2026-11-28 13:17:55.31711,2026-11-28 17:18:00
+33,Investigacion_Gobiernos_Bolivia_1825-1880.docx,C:/anvorguesa/BSXXII/data_raw/Investigacion_Gobiernos_Bolivia_1825-1880.docx,docx,41524,2026-11-28 13:17:55.347647,2026-11-28 17:18:00
+34,Presidentes_Bolivia_1825-1880_dataset_detallado.json,C:/anvorguesa/BSXXII/data_raw/Presidentes_Bolivia_1825-1880_dataset_detallado.json,json,60386,2026-11-28 13:17:55.36981,2026-11-28 17:18:00
+35,serie_anual_Bolivia_1825_1925.csv,C:/anvorguesa/BSXXII/data_raw/serie_anual_Bolivia_1825_1925.csv,csv,6277,2026-11-28 13:17:55.399712,2026-11-28 17:18:00
+36,serie_anual_Bolivia_1925_2026.csv,C:/anvorguesa/BSXXII/data_raw/serie_anual_Bolivia_1925_2026.csv,csv,10534,2026-11-28 13:17:55.450697,2026-11-28 17:18:00

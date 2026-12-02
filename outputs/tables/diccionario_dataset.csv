@@ -1,0 +1,159 @@
+nombre_tabla,campo,descripcion,tipo
+panel_anual_historico,anio,Año de referencia del panel anual,integer
+panel_anual_historico,autoridades,"Autoridades registradas en el año; texto fuente, no normalizado",text
+panel_anual_historico,cantidad_autoridades,Número de autoridades según fuente,integer
+panel_anual_historico,cambios_estimados,Cambios de autoridad estimados en fuente,integer
+panel_anual_historico,anio_transicion,Indicador de año de transición según fuente,integer
+panel_anual_historico,anio_militar_o_de_facto,Indicador de año militar/de facto según fuente,integer
+panel_anual_historico,guerra_o_conflicto,"Indicador de guerra/conflicto, disponible en una de las series",integer
+panel_anual_historico,golpe_o_transicion,"Indicador de golpe/transición, disponible en una de las series",integer
+panel_anual_historico,crisis_politica,"Indicador de crisis política, disponible en una de las series",integer
+panel_anual_historico,indicador_reforma,Indicador de reforma según fuente,integer
+panel_anual_historico,notas_eventos,Notas de evento; descripción fuente no codificada,text
+documentos,doc_id,Identificador interno derivado de hash,text
+documentos,md5,Hash MD5 del documento/texto original,text
+documentos,hash_normalizado,"MD5 de texto normalizado Unicode NFKC, minúsculas y espacios",text
+documentos,texto_original,Texto extraído original,text
+documentos,texto_limpio,Texto tras reglas de limpieza registradas,text
+oraciones,anio_evento,Año explícito detectado o año del documento,integer
+oraciones,tokens,Tokens tras reglas de preprocesamiento,text
+oraciones,stems,Stems en español,text
+inventario_archivos,file_path,Ruta local del archivo fuente,text
+orientacion_presidencial,anio,Año de inicio de la presidencia electa,integer
+orientacion_presidencial,partido,Partido o frente del presidente electo,text
+orientacion_presidencial,ideologia,Clasificación política interpretativa con fuente enlazada,text
+orientacion_presidencial,regimen_electoral,Tipo de acceso al mandato; separado de ideología,text
+orientacion_presidencial,certeza,Confianza cualitativa de la clasificación,text
+orientacion_presidencial,fuente_eleccion,Fuente para el hecho electoral,text
+orientacion_presidencial,fuente_ideologia,Fuente para la clasificación ideológica,text
+orientacion_presidencial,tipo_entidad,"Partido, frente o alianza; tipo de organización",text
+orientacion_presidencial,coalicion_gobierno,Coalición o alianza de gobierno separada del partido,text
+orientacion_presidencial,periodo_gobierno,Periodo de mandato/contexto gubernamental,text
+orientacion_presidencial,economia,Dimensión económica pendiente de codificación comparativa,text
+orientacion_presidencial,social,Dimensión social pendiente de codificación comparativa,text
+orientacion_presidencial,institucional,Dimensión institucional pendiente de codificación comparativa,text
+orientacion_presidencial,territorial,Dimensión territorial pendiente de codificación comparativa,text
+orientacion_presidencial,relaciones_exteriores,Dimensión de política exterior pendiente de codificación comparativa,text
+orientacion_presidencial,fuentes_comparables,URLs de fuentes de elección y clasificación,text
+orientacion_presidencial,desacuerdo_explicito,Registro explícito de discusión/controversia de clasificación,text
+eventos_electorales,anio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,fecha_evento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,tipo_evento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,cargo,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,candidato_ganador_o_autoridad,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,candidato_alternativo,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,partido_frente,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,votos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,votos_validos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,porcentaje_votos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,participacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,abstencion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,escanos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,electores_habilitados,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,segunda_vuelta,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,votacion_congresal,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,mecanismo_acceso,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,mecanismo_salida,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,resultado_disputado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,alianzas,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,fragmentacion_n_candidaturas,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,nivel_geografico,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,unidad_geografica,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,hecho_verificado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,interpretacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+eventos_electorales,observaciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,anio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,gobierno_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,indicador,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,valor,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,unidad,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,moneda,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,precios_corrientes_o_constantes,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,base_referencia,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,periodicidad,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,sector,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,serie_origen,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,hecho_verificado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,interpretacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+economia_fiscal,observaciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,anio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,fecha_inicio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,fecha_fin,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,tipo_conflicto,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,actor_principal,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,actor_secundario,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,demanda,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,ubicacion_departamento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,ubicacion_municipio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,zona_urbana_rural,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,evento_desencadenante,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,numero_eventos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,duracion_dias,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,escalamiento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,muertes,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,heridos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,detenciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,estado_sitio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,intervencion_militar,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,hecho_verificado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,interpretacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+conflictos_sociales,observaciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,titulo,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,tipo_documento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,autor_institucion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,fecha_publicacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,fecha_hecho_cubierto_inicio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,fecha_hecho_cubierto_fin,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,url_o_archivo,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,archivo_local,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,paginas,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,cobertura_temporal,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,cobertura_geografica,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,sesgo_o_limitacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,tipo_fuente,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+catalogo_de_fuentes,notas,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,anio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,departamento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,provincia,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,municipio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,poblacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,urbanizacion_pct,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,migracion_neta,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,alfabetizacion_pct,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,poblacion_urbana,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,poblacion_rural,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,votos,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,participacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,voto_partido,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,conflictos_registrados,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,produccion_regional,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,hecho_verificado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,interpretacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+territorio_demografia,observaciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,evento_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,anio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,fecha_inicio,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,fecha_fin,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,categoria,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,evento,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,materia_prima,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,precio_indice,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,shock_externo,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,impacto_fiscal_estimado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,impacto_social,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,impacto_politico,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,hecho_verificado,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,interpretacion,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,fuente_id,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,nivel_confianza,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar
+choques_macroeconomicos,observaciones,Campo de plantilla estructurada; revisar definición operacional y fuente antes de usar.,por validar

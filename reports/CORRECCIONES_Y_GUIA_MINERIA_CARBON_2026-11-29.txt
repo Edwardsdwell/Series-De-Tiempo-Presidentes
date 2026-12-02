@@ -1,0 +1,45 @@
+BSXXII - Correcciones y nueva guía didáctica (29-11-2026)
+
+1) Ingesta / paso 01
+- Se filtran archivos que estén en carpetas de resultados, reportes, tablas, logs, caché, snapshots y carpetas derivadas comunes.
+- Se excluyen nombres de tablas generadas por la minería, resultados de TF-IDF/sentimiento, snapshots JS, RDS y SQLite.
+- Se excluye explícitamente la carpeta de datos sintéticos del corpus real.
+- Se valida la ruta antes de abrir archivos; una ruta vacía o inexistente produce un aviso claro.
+- El ID de documento usa 16 caracteres del hash normalizado (en lugar de 10) para reducir colisiones accidentales.
+
+2) Monte Carlo / paso 06
+- Los vectores de volatilidad y entradas se filtran a valores finitos y no negativos.
+- Antes de simular se valida que existan datos y cuotas previas válidas para al menos dos partidos.
+- Se evita sample() sobre un vector vacío y se muestrea por índice, evitando el caso de un único valor igual a cero.
+- Si faltan insumos, el escenario se guarda como "Sin estimación" y se eliminan visualizaciones antiguas para no mostrar resultados desactualizados.
+
+3) Minería textual / paso 08
+- Se asignan nombres únicos a las oraciones mediante doc_id + número de oración antes de construir tokens y TF-IDF.
+- Se muestra un error explícito si el archivo de oraciones está vacío.
+- La minería no interpreta sentimiento como opinión pública ni importancia política.
+
+4) Menú nuevo: Minería de carbón
+- Se incorporó una sección didáctica con el flujo completo de preprocesamiento, parámetros, explicación sencilla de TF-IDF, tono léxico, políticas de calidad/trazabilidad y recomendaciones para exponer.
+- Incluye: lectura, filtrado, deduplicación, normalización, limpieza, segmentación, tokenización, preservación de negación y stemming.
+- Parámetros explicados: semilla 2026, unigramas/bigramas, mínimo de 4 oraciones por término, máximo 85% de documentos, unidad de TF-IDF (oración), diccionario léxico y 5.000 simulaciones Monte Carlo.
+
+5) Verificación
+- Prueba Node: 12/12 subtests pasan.
+- Sintaxis JS revisada con node --check.
+- HTML inspeccionado: navegación y secciones corresponden, IDs únicos.
+- No se pudo ejecutar el pipeline R en esta máquina de trabajo: Rscript no está instalado/disponible. Debe verificarse al ejecutar el proyecto en el entorno local con R.
+
+6) Contenido didáctico agregado
+- Se explica ventana de negación de 3 tokens, siglas protegidas, stemming y el registro de reglas de limpieza.
+- La sección contiene 7 bloques didácticos.
+- Se agrega la lectura de los números del log (246 documentos, 10.361 oraciones, 90 duplicados), y cautelas de pasos 04, 05, 07 y 08.
+- Se presenta TF-IDF con intuición y aproximación de IDF log10(N/df).
+
+7) Orquestación / paso 07 formalización
+- safe_step devuelve un estado booleano explícito.
+- El orquestador registra pasos fallidos y omite los dependientes para evitar que se formalice SQLite usando resultados antiguos.
+- Paso 07 se bloquea si falló alguno de los pasos 01–06 seleccionados; paso 08 se bloquea si falla 01 o 02, porque requiere corpus y léxico.
+- Se registra un resumen final de pasos fallidos u omitidos.
+
+8) Pipeline dependencias
+- El registro de cada paso ahora devuelve éxito/fallo explícito. Si falla un paso seleccionado, se bloquean los pasos que dependen de él y se registra la razón, evitando formalizar bases o minería desde tablas viejas.

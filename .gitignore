@@ -1,0 +1,28 @@
+# R / editor state
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+.env.*
+!.env.example
+!.Renviron.example
+
+# Dependencies and test output
+node_modules/
+playwright-report/
+test-results/
+
+# Runtime logs and temporary files
+outputs/logs/
+outputs/tmp/
+*.tmp
+*.lock
+
+# Regenerable analytical outputs (keep sources and SQLite database)
+outputs/plots/
+reports/interactivo_*_files/
+
+# Large generated exports and caches
+data_clean/dataset_maestro/
+data_clean/dataset_maestro.zip

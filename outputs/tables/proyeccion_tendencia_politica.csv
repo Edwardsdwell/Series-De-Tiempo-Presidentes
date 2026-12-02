@@ -1,0 +1,11 @@
+dimension,valor,probabilidad,n_historia,anio_corte,vida_media_anos,metodo
+ideologia,centroderecha,0.3882407237813783,4,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+ideologia,centroizquierda,0.05318199048039492,2,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+ideologia,derecha,0.05062980612324016,1,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+ideologia,izquierda,0.5079474796149867,4,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,ADN,0.05062980612324016,1,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,MAS,0.5079474796149867,4,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,MIR,0.03189477924338331,1,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,MNR,0.1330824898343118,3,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,PDC,0.2551582339470665,1,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas
+partido,UDP,0.02128721123701161,1,2025,12,Frecuencia histórica ponderada; no calibrada con encuestas

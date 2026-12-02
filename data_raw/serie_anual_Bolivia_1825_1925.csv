@@ -1,0 +1,102 @@
+﻿year,authorities,n_authorities,changes_est,war_conflict,coup_transition,political_crisis,reform_marker,event_notes
+1825,Simón Bolívar; Antonio José de Sucre,2,1,0,0,0,0,Fundación de la República; declaración de independencia el 6 de agosto.
+1826,Antonio José de Sucre,1,0,0,0,0,0,Constitución bolivariana y organización inicial del Estado.
+1827,Antonio José de Sucre,1,0,0,0,0,0,
+1828,Antonio José de Sucre; José María Pérez de Urdininea; José Miguel de Velasco (I); Pedro Blanco Soto,4,3,0,1,1,0,"Crisis fundacional, intervención peruana y gobiernos interinos."
+1829,José Miguel de Velasco (II); Andrés de Santa Cruz,2,1,0,1,1,0,Santa Cruz asume; comienza etapa de consolidación.
+1830,Andrés de Santa Cruz,1,0,0,0,0,0,
+1831,Andrés de Santa Cruz,1,0,0,0,0,1,Constitución de 1831; creación de la Universidad Mayor de San Andrés.
+1832,Andrés de Santa Cruz,1,0,0,0,0,1,Creación de la Universidad Mayor de San Simón.
+1833,Andrés de Santa Cruz,1,0,0,0,0,0,
+1834,Andrés de Santa Cruz,1,0,0,0,0,1,Constitución durante el gobierno de Santa Cruz.
+1835,Andrés de Santa Cruz,1,0,0,0,0,0,
+1836,Andrés de Santa Cruz,1,0,1,0,0,0,Confederación Perú-Boliviana.
+1837,Andrés de Santa Cruz,1,0,1,0,0,0,
+1838,Andrés de Santa Cruz,1,0,1,0,0,0,
+1839,Andrés de Santa Cruz; José Miguel de Velasco (III),2,1,1,1,1,0,Fin de la Confederación tras derrota en Yungay.
+1840,José Miguel de Velasco (III),1,0,0,0,0,0,
+1841,José Miguel de Velasco (III); Sebastián Ágreda; Mariano Enrique Calvo; José Ballivián,4,3,1,1,1,0,Batalla de Ingavi; consolidación de Ballivián.
+1842,José Ballivián,1,0,0,0,0,0,
+1843,José Ballivián,1,0,0,0,0,0,
+1844,José Ballivián,1,0,0,0,0,0,
+1845,José Ballivián,1,0,0,0,0,0,
+1846,José Ballivián,1,0,0,0,0,0,
+1847,José Ballivián; Eusebio Guilarte,2,1,0,1,1,0,Crisis de sucesión y mandatos breves.
+1848,Eusebio Guilarte; José Miguel de Velasco (IV); Manuel Isidoro Belzu,3,2,0,1,1,0,Cambio de poder y ascenso de Belzu.
+1849,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1850,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1851,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1852,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1853,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1854,Manuel Isidoro Belzu,1,0,0,0,0,0,
+1855,Manuel Isidoro Belzu; Jorge Córdova,2,1,0,0,0,0,
+1856,Jorge Córdova,1,0,0,0,0,0,
+1857,Jorge Córdova; José María Linares,2,1,0,1,1,1,Ascenso de Linares.
+1858,José María Linares,1,0,0,0,0,0,
+1859,José María Linares,1,0,0,0,0,0,
+1860,José María Linares,1,0,0,0,0,0,
+1861,"José María Linares; Junta: Achá, Sánchez y Fernández; José María Achá",3,2,0,1,1,1,Junta y transición hacia Achá.
+1862,José María Achá,1,0,0,0,0,0,
+1863,José María Achá,1,0,0,0,0,0,
+1864,José María Achá; Mariano Melgarejo,2,1,0,1,1,1,Golpe y ascenso de Melgarejo.
+1865,Mariano Melgarejo,1,0,0,0,0,0,
+1866,Mariano Melgarejo,1,0,0,0,0,0,
+1867,Mariano Melgarejo,1,0,0,0,0,0,
+1868,Mariano Melgarejo,1,0,0,0,0,0,
+1869,Mariano Melgarejo,1,0,0,0,0,0,
+1870,Mariano Melgarejo,1,0,0,0,0,0,
+1871,Mariano Melgarejo; Agustín Morales,2,1,0,1,1,1,Caída de Melgarejo; ascenso de Morales.
+1872,Agustín Morales; Tomás Frías (I),2,1,0,0,1,0,Muerte de Morales durante el ejercicio; sucesión constitucional.
+1873,Tomás Frías (I); Adolfo Ballivián,2,1,0,0,0,0,Gobierno de Adolfo Ballivián.
+1874,Adolfo Ballivián; Tomás Frías (II),2,1,0,0,0,0,Segundo gobierno de Tomás Frías.
+1875,Tomás Frías (II),1,0,0,0,0,0,
+1876,Tomás Frías (II); Hilarión Daza,2,1,0,1,1,0,Golpe y ascenso de Daza.
+1877,Hilarión Daza,1,0,0,0,0,0,
+1878,Hilarión Daza,1,0,0,0,0,0,
+1879,Hilarión Daza,1,0,1,0,1,0,"Guerra del Pacífico; crisis territorial, militar y política."
+1880,Narciso Campero,1,0,1,0,1,0,Campero asume durante guerra/posguerra.
+1881,Narciso Campero,1,0,1,0,0,0,
+1882,Narciso Campero,1,0,1,0,0,0,
+1883,Narciso Campero,1,0,1,0,0,0,
+1884,Narciso Campero; Gregorio Pacheco,2,1,1,0,0,1,"Posguerra, reconstrucción y transición conservadora."
+1885,Gregorio Pacheco,1,0,0,0,0,0,
+1886,Gregorio Pacheco,1,0,0,0,0,0,
+1887,Gregorio Pacheco,1,0,0,0,0,0,
+1888,Gregorio Pacheco; Aniceto Arce,2,1,0,0,0,0,Ascenso de Arce; ferrocarriles y modernización.
+1889,Aniceto Arce,1,0,0,0,0,0,
+1890,Aniceto Arce,1,0,0,0,0,0,
+1891,Aniceto Arce,1,0,0,0,0,0,
+1892,Aniceto Arce; Mariano Baptista,2,1,0,0,0,0,Gobierno de Baptista.
+1893,Mariano Baptista,1,0,0,0,0,0,
+1894,Mariano Baptista,1,0,0,0,0,0,
+1895,Mariano Baptista,1,0,0,0,0,0,
+1896,Mariano Baptista; Severo Fernández Alonso,2,1,0,0,0,0,Fernández Alonso; tensiones regionales.
+1897,Severo Fernández Alonso,1,0,0,0,0,0,
+1898,Severo Fernández Alonso,1,0,1,0,1,0,Ley de radicatoria y escalada federal.
+1899,"Severo Fernández Alonso; Junta: Pando, Reyes Ortiz y Pinilla; José Manuel Pando",3,2,1,1,1,1,"Guerra Federal, junta transitoria y victoria liberal."
+1900,José Manuel Pando,1,0,0,0,0,0,La Paz se consolida como sede de gobierno de facto.
+1901,José Manuel Pando,1,0,0,0,0,0,
+1902,José Manuel Pando,1,0,0,0,0,0,
+1903,José Manuel Pando,1,0,0,0,0,0,
+1904,José Manuel Pando; Ismael Montes (I),2,1,0,0,0,1,Montes; tratado con Chile y obras de infraestructura.
+1905,Ismael Montes (I),1,0,0,0,0,0,
+1906,Ismael Montes (I),1,0,0,0,0,0,
+1907,Ismael Montes (I),1,0,0,0,0,0,
+1908,Ismael Montes (I),1,0,0,0,0,0,
+1909,Ismael Montes (I); Eliodoro Villazón,2,1,0,0,0,0,Villazón; continuidad liberal.
+1910,Eliodoro Villazón,1,0,0,0,0,0,
+1911,Eliodoro Villazón,1,0,0,0,0,0,
+1912,Eliodoro Villazón,1,0,0,0,0,0,
+1913,Eliodoro Villazón; Ismael Montes (II),2,1,0,0,0,0,Segundo mandato de Montes.
+1914,Ismael Montes (II),1,0,0,0,0,0,
+1915,Ismael Montes (II),1,0,0,0,0,0,
+1916,Ismael Montes (II),1,0,0,0,0,0,
+1917,Ismael Montes (II); José Gutiérrez Guerra,2,1,0,0,0,0,Gutiérrez Guerra; tramo final liberal.
+1918,José Gutiérrez Guerra,1,0,0,0,0,0,
+1919,José Gutiérrez Guerra,1,0,0,0,0,0,
+1920,"José Gutiérrez Guerra; Junta: Saavedra, Escalier y Ramírez",2,1,0,1,1,0,Golpe y junta; ruptura del ciclo liberal.
+1921,"Junta: Saavedra, Escalier y Ramírez; Bautista Saavedra",2,1,0,0,1,1,Comienza el gobierno de Saavedra.
+1922,Bautista Saavedra,1,0,0,0,0,1,
+1923,Bautista Saavedra,1,0,0,0,0,1,
+1924,Bautista Saavedra,1,0,0,0,0,1,
+1925,Bautista Saavedra; Felipe Segundo Guzmán,2,1,0,0,0,1,Centenario; Saavedra sale en septiembre y Guzmán entra.

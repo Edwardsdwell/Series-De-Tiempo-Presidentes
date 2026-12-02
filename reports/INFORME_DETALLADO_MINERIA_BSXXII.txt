@@ -1,0 +1,442 @@
+INFORME DETALLADO DEL PROYECTO BSXXII
+Atlas político de Bolivia: corpus documental, minería de texto, series históricas y señales exploratorias
+
+1. PROPÓSITO GENERAL
+
+BSXXII es una aplicación local de investigación para explorar la historia política boliviana a través de documentos, cronologías, datos electorales estructurados y series anuales. El objetivo operativo es organizar fuentes, convertir documentos en unidades de análisis, extraer señales textuales, construir indicadores longitudinales y facilitar que una persona investigadora identifique patrones o años que merecen revisión.
+
+
+El proyecto NO es un sistema que determine objetivamente qué gobierno fue bueno o malo, no establece causalidad a partir de coincidencias y no es un pronóstico electoral calibrado. Los resultados dependen de la calidad, cobertura, sesgo y estructura de las fuentes ingresadas. Las métricas exploratorias deben interpretarse como señales para investigar, no como conclusiones automáticas.
+
+2. ARQUITECTURA Y COMPONENTES
+
+El proyecto usa R para el pipeline de procesamiento, SQLite para persistencia, JavaScript/HTML/CSS para el Atlas, Node.js para algunas tareas operativas y pruebas, y archivos CSV/RDS/JSON para intercambio y snapshot.
+
+R/00_utils.R: configura rutas, parámetros, logging, dependencias, funciones de lectura y guardado, periodos históricos y utilidades.
+R/01_ingesta_preprocesamiento.R: lee archivos, extrae texto, limpia, calcula metadatos y hashes, deduplica, divide en oraciones, tokeniza y calcula stems.
+R/02_extraccion_gestiones_pesos.R: clasifica oraciones por eje temático y tipo de enunciado, calcula tono léxico, magnitud y peso factual.
+R/03_series_tiempo_partidos.R: construye panel anual, indicadores electorales cuando los datos pasan controles, señales temporales, ciclo de vida de partidos y clivajes.
+R/04_ganadores_esperados_vs_reales.R: estima probabilidades para candidaturas/partidos en elecciones usando únicamente información anterior y compara resultados con líneas base.
+R/05_anomalias_gmm_lof.R: identifica perfiles poco comunes con GMM y LOF, aplicando estandarización y reducción de dimensionalidad.
+R/06_predicciones.R: realiza proyecciones de fragmentación y escenarios Monte Carlo cuando existe una serie electoral verificable; si falta, omite esas estimaciones y conserva análisis textuales.
+R/07_api.R: API local para consultar estado, ejecutar pasos, leer logs, subir fuentes, consultar tablas, reconstruir snapshot y actualizar radar.
+R/08_dataset_formal.R: construye y actualiza la base SQLite, exporta tablas, diccionario y controles de calidad.
+R/09_mineria_textual.R: nuevo paso 08 del pipeline. Genera frecuencia, TF-IDF, resultados de tono léxico por año/documento, ejemplos de oraciones y CSV; produce el snapshot que consume la pestaña Extracción de Texto.
+app/index.html: estructura y navegación del Atlas.
+app/js/analisis.js: cálculos generales de series, estadísticas, ciclos, ruptura y comparación.
+app/js/narrativa.js: textos de lectura e interpretación contextual de indicadores.
+app/js/graficos.js: dibujos y gráficos de la interfaz.
+app/js/vistas.js: renderizado de vistas, navegación, filtros y control temporal.
+app/js/operativo.js: interacción con API, pipeline, carga de archivos, scraping y actualización de estado.
+app/js/mineria-texto.js: nueva lógica de tablas, pestañas internas, filtros y descargas de minería de texto.
+app/data/atlas-data.js: snapshot de los datos del Atlas histórico.
+app/data/mineria-texto-data.js: snapshot de tablas de minería de texto para carga rápida.
+
+3. PIPELINE: QUÉ HACE Y POR QUÉ
+
+PASO 01 — INGESTA Y PREPROCESAMIENTO
+
+Entradas: PDF, Word/DOCX, TXT, Markdown, CSV documental y JSON. Los CSV estructurados del sistema (elecciones, gobiernos, series y otros catálogos) se excluyen de la ingesta como si fueran documentos para no convertir cada fila de datos en prosa.
+
+Cómo se hace:
+- Se identifica el formato por extensión.
+- PDF: se extrae texto por página con pdftools. Si hay páginas con muy poco texto y Tesseract está disponible, se intenta OCR en español y se conserva la extracción que recupera más contenido.
+- DOCX: se leen párrafos y celdas de tabla con officer/readtext.
+- DOC: se usa antiword cuando está instalado; de lo contrario se intenta readtext.
+- TXT/MD: se leen como texto UTF-8.
+- JSON: se recorren las estructuras y se conservan cadenas suficientemente largas para construir el texto.
+- CSV documental: se detecta separador y columna textual; cada fila no vacía puede convertirse en una unidad documental.
+
+Fragmento representativo:
+
+leer_doc <- function(path) {
+  ext <- tolower(tools::file_ext(path))
+  switch(ext,
+    pdf = paste(pdftools::pdf_text(path), collapse = "\n"),
+    docx = ...,
+    txt = ..., md = ...,
+    json = ...,
+    stop("extensión no soportada: ", ext))
+}
+
+
+El código real incluye rutas específicas por formato, OCR opcional y control de errores. La razón de mantener varios lectores es que el corpus contiene fuentes en formatos heterogéneos. No se debe confundir extracción de texto con OCR perfecto: los errores de reconocimiento pueden alterar nombres, fechas y cifras.
+
+
+3.1. LIMPIEZA Y NORMALIZACIÓN
+
+Las reglas corrigen problemas de extracción y tipografía: ligaduras de imprenta (fi/fl), s larga, comillas tipográficas, palabras cortadas por salto de línea, espacios duplicados y algunos errores ortográficos históricos/OCR registrados. La limpieza está registrada en outputs/tables/reglas_limpieza.csv.
+
+Fragmento:
+
+limpiar_texto <- function(x) {
+  x <- stringi::stri_trans_nfc(iconv(x, to = "UTF-8", sub = ""))
+  x <- gsub("-[ \\t]*\\n[ \\t]*", "", x)
+  x <- gsub("([^\\n.!?:;])\\n(?!\\n)", "\\1 ", x, perl = TRUE)
+  for (i in seq_len(nrow(REGLAS_LIMPIEZA)))
+    x <- gsub(REGLAS_LIMPIEZA$patron[i], REGLAS_LIMPIEZA$reemplazo[i], x, perl = TRUE)
+  x <- gsub("[ \\t]+", " ", x)
+  trimws(gsub("\\n{2,}", "\\n", x))
+}
+
+
+La normalización no intenta modernizar el contenido histórico ni reescribir la opinión de autores. Su propósito es hacer el texto legible y reducir ruido técnico, dejando reglas explícitas para auditar cambios.
+
+
+3.2. METADATOS, HASHES Y DEDUPLICACIÓN
+
+Cada documento obtiene identificadores, hashes, longitud, conteos de palabras/párrafos/cifras, años mencionados, calidad de extracción y una alerta OCR. Se calcula un hash del original y otro de una versión normalizada (Unicode NFKC, minúsculas y espacios consolidados). Los duplicados con hash normalizado se retiran del análisis para evitar que la misma fuente tenga peso repetido, aunque el inventario de archivos conserva la procedencia.
+
+Fragmento conceptual:
+
+normalizar_hash_texto <- function(x) {
+  stringi::stri_trans_nfkc(tolower(stringi::stri_replace_all_regex(x, "\\s+", " ")))
+}
+doc_id <- paste0("D", substr(hash_normalizado, 1, 10))
+
+
+La deduplicación es importante porque TF, frecuencia, TF-IDF y los indicadores de cobertura pueden cambiar artificialmente si un mismo documento está repetido. El hash no demuestra que dos documentos tengan el mismo autor o contenido editorial; identifica equivalencia de contenido normalizado.
+
+
+3.3. DIVISIÓN EN ORACIONES
+
+El documento se divide usando límites de oración de stringi. Se descartan unidades demasiado cortas (menos de 15 caracteres) para reducir títulos, restos de OCR y fragmentos que no tienen suficiente contexto. Para cada oración se conserva texto original, texto normalizado, año de evento, tokens y stems. El año se detecta dentro de la oración si hay un año en el rango admitido; si no, se usa el año asociado al documento. Esta regla puede producir año documental como aproximación cuando la oración no menciona año: la interfaz y el informe deben dejar claro que no equivale necesariamente al año del acontecimiento.
+
+
+3.4. TOKENIZACIÓN, STOPWORDS, NEGACIÓN Y STEMMING
+
+La tokenización separa palabras y elimina puntuación, símbolos y números. Se transforma el texto a minúsculas y ASCII para normalizar tildes y variaciones. Siglas conocidas se protegen antes de la normalización para evitar perder su identidad. Se eliminan stopwords españolas y tokens de longitud menor o igual a dos.
+
+Fragmentos del código:
+
+NEG_WORDS <- c("no", "nunca", "jamas", "sin", "ni", "tampoco", "nada", "ningun", "ninguno", "ninguna")
+
+marcar_neg <- function(tok, v = 3) {
+  out <- tok
+  for (i in which(tok %in% NEG_WORDS)) if (i < length(tok)) {
+    j <- (i + 1):min(i + v, length(tok))
+    out[j] <- ifelse(out[j] %in% NEG_WORDS, out[j], paste0("neg_", out[j]))
+  }
+  out
+}
+
+tokenizar <- function(txt) {
+  x <- ascii(proteger_siglas(txt))
+  lst <- as.list(quanteda::tokens(x, remove_punct = TRUE,
+    remove_numbers = TRUE, remove_symbols = TRUE))
+  lapply(lst, function(t) {
+    t <- marcar_neg(t)
+    b <- sub("^neg_", "", t)
+    t[!(b %in% STOP_ES) & nchar(b) > 2]
+  })
+}
+
+stem_tok <- function(t) {
+  neg <- startsWith(t, "neg_")
+  b <- sub("^neg_", "", t)
+  paste0(ifelse(neg, "neg_", ""), SnowballC::wordStem(b, "spanish"))
+}
+
+
+La negación se marca sobre las siguientes tres palabras, no sobre todo el resto del párrafo. Esto permite distinguir, de manera rudimentaria, “desarrollo” de “no desarrollo”. La regla es una ventana mecánica y no entiende negaciones complejas, ironía, dobles negaciones, citas o contexto semántico. SnowballC reduce variantes de palabras a raíces; esto ayuda a agrupar “desarrollar”, “desarrollo” y formas afines, pero pierde diferencias morfológicas y parte del significado.
+
+
+4. MINERÍA DE TEXTO: TÉCNICAS Y APLICACIÓN
+
+La minería de texto es el conjunto de pasos que transforma texto libre en variables computables. En BSXXII se utiliza para localizar temas, medir vocabulario, obtener señales de tono y observar cambios en el corpus a través del tiempo. El flujo es: fuente -> texto extraído -> limpieza -> oración -> tokens -> stems -> matrices/contadores -> agregación -> visualización.
+
+
+4.1. FRECUENCIA DE PALABRAS
+
+La frecuencia absoluta cuenta cuántas veces aparece cada token en el conjunto de oraciones. En la tabla de la pestaña se muestra el término base: si el token estaba marcado como negado, el prefijo neg_ se retira para que la tabla agrupe la palabra. Esto significa que la tabla de frecuencia no separa “paz” de “no paz”; la marca de negación sí se conserva en los stems utilizados por otras operaciones.
+
+Fórmula:
+
+f(t) = cantidad de apariciones del término t en todo el corpus.
+
+Se usa porque es simple y permite responder: ¿qué términos se repiten más? No responde: ¿qué término es más importante?, ¿quién lo dijo?, ¿con qué intención?, ¿cuál es su postura? Una palabra común puede aparecer mucho porque hay un documento largo, un tema frecuente o una fuente con vocabulario repetitivo.
+
+La tabla exportada es outputs/tables/frecuencia_palabras.csv. La interfaz muestra un top 60 y permite filtrar o descargar el CSV.
+
+
+4.2. TF-IDF
+
+TF-IDF significa Term Frequency – Inverse Document Frequency. En esta nueva vista se define una oración como unidad-documento. Cada oración usa los stems generados por el paso 01; el vocabulario se limita con frecuencia mínima (4 documentos analíticos/oraciones, según el motor de cálculo) y máxima proporción (0.85) para reducir términos demasiado raros o excesivamente generales. Se consideran unigramas y bigramas.
+
+La idea matemática es combinar:
+
+TF(t,d): cuántas veces el término t aparece en la unidad d, con una transformación/normalización de frecuencia.
+IDF(t): qué tan raro es t en el conjunto de unidades.
+TF-IDF(t,d) = TF(t,d) × IDF(t)
+
+Una forma común de IDF suavizado es:
+
+IDF(t) = log((1 + N)/(1 + DF(t))) + 1
+
+N es el número de oraciones y DF(t) el número de oraciones que contienen el término. La variante exacta depende del motor y sus parámetros. El snapshot inicial de esta edición se calculó con scikit-learn y TF-IDF L2-normalizado por oración; el paso 08 de regeneración del pipeline en R usa quanteda. Al regenerar desde R, los pesos pueden cambiar ligeramente porque el esquema de ponderación y normalización de las librerías no es idéntico. El informe no debe presentar ambos como valores matemáticamente idénticos.
+
+
+¿Por qué TF-IDF?
+
+La frecuencia sola favorece términos que aparecen por todas partes. TF-IDF baja el peso relativo de palabras presentes en muchas oraciones y destaca términos que aparecen con más fuerza en determinadas unidades. Sirve para explorar vocabulario distintivo y expresiones de dos palabras. No es una probabilidad, no es un porcentaje de importancia política y no detecta por sí solo ideología.
+
+La tabla tfidf_top.csv contiene términos ordenados por peso medio de TF-IDF. La interfaz ofrece filtro y descarga. Los términos se presentan como stems; esto explica formas abreviadas como desarroll, polit o boliv.
+
+
+4.3. N-GRAMAS
+
+Un unig rama (n=1) es una palabra. Un bigrama (n=2) es una secuencia de dos tokens contiguos. Los bigramas pueden mostrar expresiones como “política económica”, “conflicto social” o “reforma agraria” con más contexto que las palabras aisladas. En esta versión se calculan unigramas y bigramas sobre stems; se filtran por aparición documental mínima y máxima para reducir ruido.
+
+Los bigramas dependen de la tokenización: si una frase fue cortada incorrectamente o se perdió un signo, el par de tokens puede no representar una expresión real. Deben interpretarse como pistas, no como etiquetas semánticas definitivas.
+
+
+4.4. ANÁLISIS DE TONO / SENTIMIENTO LÉXICO
+
+El proyecto original contiene una función de tono en R/02_extraccion_gestiones_pesos.R. No usa un modelo neuronal, embeddings, un clasificador entrenado ni un modelo de lenguaje. Usa dos listas pequeñas y transparentes: términos positivos y negativos, reducidos a stems.
+
+Léxico positivo original:
+crecimiento, estabilidad, progreso, acuerdo, paz, mejora, desarrollo, éxito, avance, diálogo, reconciliación.
+
+Léxico negativo original:
+crisis, déficit, conflicto, represión, masacre, caída, inflación, pobreza, violencia, golpe, derrota, bloqueo, huelga, devaluación, deuda, protesta, insurrección.
+
+La función revisa stems de cada oración, calcula coincidencias y cambia la contribución de palabras marcadas con negación. El tono se calcula separado de los pesos factuales; una oración de discurso no se considera automáticamente hecho o consecuencia.
+
+Fragmento original representativo:
+
+tono <- function(stems) vapply(strsplit(stems, " ", fixed = TRUE), function(t) {
+  if (!length(t)) return(0)
+  neg <- startsWith(t, "neg_")
+  b <- sub("^neg_", "", t)
+  sg <- ifelse(neg, -1, 1)
+  s <- sum(sg[b %in% LEX_POS]) - sum(sg[b %in% LEX_NEG])
+  h <- sum(b %in% c(LEX_POS, LEX_NEG))
+  s / (h + 1)
+}, numeric(1))
+
+
+Interpretación del score:
+- Score mayor que 0: la oración tiene balance léxico positivo.
+- Score menor que 0: balance léxico negativo.
+- Score igual a 0 con coincidencias: palabras positivas y negativas se compensan o la regla produce balance.
+- Sin coincidencias: no hay evidencia en el diccionario; NO equivale a neutralidad real.
+
+La fórmula usa divisor h+1 para moderar puntuaciones con pocos hits. Las negaciones invierten la contribución de los términos detectados en una ventana limitada. El score no es un porcentaje ni una probabilidad.
+
+El tono medio por año/documento se calcula solo sobre oraciones que contienen términos del léxico. Las tablas muestran además oraciones sin coincidencia. La cobertura léxica informa qué fracción del corpus está realmente cubierta por el vocabulario; una cobertura baja implica que gran parte del lenguaje no se clasifica.
+
+Advertencias:
+1) El diccionario fue construido para el contexto político/histórico y es pequeño.
+2) Palabras polisémicas pueden producir falsos positivos: “paz”, “desarrollo”, “crisis”, “deuda”, “golpe” no siempre se usan con el mismo sentido.
+3) La negación de tres tokens es una heurística: puede fallar ante frases complejas.
+4) El tono de una fuente no equivale a la opinión de una persona, un partido o toda la población.
+5) El contenido puede ser una cita, crítica, análisis, discurso o resumen de otro autor; el sistema no identifica automáticamente quién sostiene la frase.
+6) El vocabulario positivo/negativo mide tonalidad de redacción, no calidad objetiva del gobierno.
+
+
+4.5. TABLAS DE RESULTADOS EN LA PESTAÑA “EXTRACCIÓN DE TEXTO”
+
+La nueva pestaña se divide en cuatro vistas internas:
+
+RESUMEN: indicadores del corpus, cobertura del léxico y tabla anual de tono.
+TF-IDF: ranking de términos/ngramas con peso medio; filtro por texto y botón de exportación CSV.
+FRECUENCIA: ranking de tokens más frecuentes; filtro y descarga CSV.
+TONO / SENTIMIENTO: resumen por documento, muestras de oraciones con tono negativo/positivo y tabla de conteos por categoría.
+
+La interfaz no ejecuta la minería cada vez que se abre. Carga un snapshot local generado por el pipeline. Esto hace que la navegación sea rápida y reproducible; para actualizar resultados hay que ejecutar el paso 08. El snapshot está en app/data/mineria-texto-data.js. Las tablas de exportación están en outputs/tables/.
+
+
+5. CLASIFICACIÓN TEMÁTICA Y PESOS FACTUALES (PASO 02)
+
+El paso 02 usa seis expresiones regulares por prefijo para detectar ejes:
+- economía/fiscalidad;
+- institucionalidad/constitución;
+- tierra/recursos;
+- conflictividad social;
+- relaciones exteriores;
+- infraestructura/educación/salud.
+
+Una oración puede pertenecer a más de un eje (clasificación multilabel). Los prefijos se usan porque las raíces pueden aparecer en diferentes formas. La asignación es lexical/rule-based: no es una clasificación supervisada ni comprende semántica completa. Se deben auditar coincidencias y falsos positivos.
+
+El tipo de enunciado se identifica con reglas:
+- consecuencia_documentada: aparece un verbo causal/consecuencial del listado.
+- hecho_acto: aparece un verbo de acción institucional y se acompaña de cifra o año.
+- discurso: categoría de respaldo cuando no se activa ninguna regla anterior.
+
+El tono discursivo se mantiene independiente de la magnitud factual. La magnitud busca representar escala de cifras documentadas, no mérito o gravedad moral.
+
+Ponderación factual documentada:
+
+peso = w_tipo × w_fuente × magnitud × decaimiento × respaldo
+
+w_tipo: pondera tipo de enunciado (hecho, consecuencia, discurso).
+w_fuente: pondera la clase de fuente (decreto/ley/acta, crónica, análisis, ensayo, programa u otro).
+magnitud: escala logarítmica de cifras extraídas, con tope 3; se excluyen años.
+decaimiento: exp(-lambda × max(0, año_documento - año_evento)); fuentes posteriores al evento reciben decaimiento temporal según parámetro.
+respaldo: multiplicador que aumenta con documentos distintos para la misma gestión-eje-año, con tope configurado.
+
+La finalidad es evitar que una sola frase de discurso tenga el mismo peso que un acto documentado y que un único documento posterior sea confundido con respaldo múltiple. El peso es un índice operacional; no es causalidad ni una medida de bienestar.
+
+
+6. SERIES ANUALES Y SISTEMA DE PARTIDOS (PASO 03)
+
+Se combinan las tablas de eje, tono, contexto regional y fuentes históricas por año. Los pesos temáticos se transforman a formato ancho: una columna por eje. La proporción temática se calcula dividiendo cada peso de eje por el peso total de ese año. Si el total es cero, se evita dividir por cero.
+
+En elecciones, el programa exige campos mínimos, denominador de votos válidos, porcentaje, vuelta y fuente. Revisa valores no negativos, porcentaje en rango, ausencia de duplicados por contienda/vuelta/organización, un denominador común por contienda y vuelta, suma de votos igual al denominador y porcentajes que sumen aproximadamente 100. Si falla la validación, se bloquean métricas electorales; no se rellena con cuotas inventadas.
+
+Indicadores electorales:
+ENP (número efectivo de partidos) = 1 / sum(share_i^2). Se interpreta como el número equivalente de partidos de igual tamaño.
+Volatilidad Pedersen = 0.5 × sum(abs(share_i,t - share_i,t-1)) sobre las cuotas por partido; compara distribución de voto entre elecciones.
+Entrantes: cuota de partidos no presentes en la elección anterior.
+Ganador: partido con mayor cuota observada.
+
+La volatilidad requiere partidos comparables y la cuota electoral bien formada. Las alianzas y cambios de nombre pueden afectar su medición; por eso se documentan como problema de armonización, no como un detalle técnico menor.
+
+
+7. EVALUACIÓN “GANADORES ESPERADOS VS. REALES” (PASO 04)
+
+El paso 04 crea variables explicativas basadas solo en elecciones previas:
+- apoyo del partido en la elección anterior;
+- cambio de apoyo frente a la elección previa;
+- condición de partido incumbente;
+- duración de la racha del incumbente;
+- interacción incumbencia-conflictividad;
+- fragmentación de la oposición.
+
+El modelo principal es regresión logística (GLM binomial): estima la probabilidad de que cada partido gane. Si falla o genera probabilidades inválidas, el código utiliza un modelo de respaldo basado solo en apoyo previo. Las probabilidades se normalizan para sumar 1 dentro de la elección.
+
+Se comparan esquemas expanding-window (crece la historia de entrenamiento) y rolling-window (usa una ventana limitada de elecciones anteriores). La evaluación temporal evita entrenar con información del futuro. Se comparan accuracy top-1, Brier score, log-loss, calibración y líneas base de persistencia del incumbente y mayor apoyo previo. El paso se omite cuando no hay suficiente número de elecciones o candidatos para validación; no se fabrican predicciones.
+
+Este es un modelo de resultados electorales, no de sentimiento textual. Sus variables se derivan de cuotas de voto y contexto histórico; su validez depende de la cantidad de elecciones, consistencia de partidos y cobertura.
+
+
+8. ANOMALÍAS (PASO 05)
+
+El paso 05 busca años o documentos cuyo perfil multivariado sea poco común. Se preparan las variables, se imputan valores faltantes con mediana por columna para el cálculo (conservando los campos originales en otras tablas), se descartan columnas sin variación, se estandariza y se usa PCA para reducir dimensionalidad. Se retienen componentes suficientes para explicar aproximadamente 90% de la varianza, con límites de componentes.
+
+GMM (Gaussian Mixture Model, mezcla de gaussianas): modela la densidad como mezcla de distribuciones. Un puntaje alto de -log densidad significa que el perfil tiene baja probabilidad bajo el modelo ajustado; se considera candidato inusual.
+LOF (Local Outlier Factor): compara densidad local del punto con la densidad de sus vecinos. Un valor alto indica que el punto está menos densamente rodeado que sus vecinos.
+
+Se marcan percentiles superiores de ambos métodos. Las categorías distinguen ambos, solo_GMM, solo_LOF y ninguno. Se evalúa sensibilidad variando G (número de componentes GMM) y k (vecinos LOF), y se calcula Jaccard entre conjuntos de alertas. Se muestran factores que más se apartan, pero la señal no prueba fraude, golpe, crisis ni error de fuente.
+
+La detección se aplica al panel anual y, si hay suficientes documentos, al conjunto de documentos. La imputación, estandarización y PCA son transformaciones necesarias para los modelos; también pueden influir en qué punto se considera raro.
+
+
+9. PREDICCIONES Y ESCENARIOS (PASO 06)
+
+El paso 06 estima tendencias de clivajes usando agregación temporal por bloques de cinco años y regresión lineal sobre la parte reciente. La lectura del resultado es exploratoria y se acompaña de errores estándar y medidas de tendencia.
+
+Si hay una serie electoral válida:
+- ARIMA se usa para proyectar el número efectivo de partidos (ENP) y producir intervalos del 80% y 95%.
+- Monte Carlo simula repartos futuros de cuotas con distribuciones Dirichlet; se calibra un parámetro de concentración (kappa) a volatilidad histórica.
+- La entrada de partidos nuevos y la volatilidad se muestrean de las elecciones recientes, con perturbaciones explícitas.
+- Se resumen escenarios (continuidad, alternancia, nuevo entrante, fragmentación alta) con intervalos de Wilson.
+- Se cruza, cuando es posible, la divergencia de modelos con alertas de anomalías.
+
+Sin votos verificados, el programa elimina archivos de proyecciones electorales obsoletos, conserva tendencias de orientación/partido si existe esa tabla y registra que no se dispone de una estimación de fragmentación. Las probabilidades de escenarios son condicionales a los supuestos del Monte Carlo y no son probabilidades reales garantizadas.
+
+
+10. SQLITE Y DATASET FORMAL (PASO 07)
+
+SQLite es una base de datos embebida, almacenada en un archivo. No requiere un servidor de bases de datos ni credenciales. La construcción formal registra fuentes, documentos, oraciones, panel anual, eventos y tablas estructuradas. Se crean tablas y vistas con nombres internos estables; los CSV exportados traducen nombres de campos al español para facilitar lectura.
+
+Tablas principales:
+source_files: inventario de archivos, ubicación, tamaño, fecha y tipo.
+documents: identificadores, metadatos, hashes, texto raw y texto limpio.
+sentences: oración, año, texto normalizado, tokens y stems.
+annual_panel: métricas consolidadas por año.
+annual_event_notes: notas históricas.
+structured_records: filas de CSV estructurados.
+
+El diccionario de variables es una ayuda para saber qué representa cada columna. La presencia de una variable en SQLite no significa que todos los años tengan dato ni que la fuente sea correcta. Debe consultarse la cobertura y las cautelas.
+
+
+11. API Y OPERACIÓN
+
+La API local permite:
+GET /api/estado: estado de ejecución, tablas y archivos disponibles.
+POST /api/ejecutar?pasos=...: ejecutar pasos seleccionados en proceso en segundo plano.
+GET /api/logs: recuperar últimas líneas de log.
+POST /api/subir?nombre=...: cargar archivo al directorio data_raw, con sanitización de nombre.
+GET /api/tabla?nombre=...: devolver filas de CSV de tablas generadas.
+POST /api/dataset/construir: reconstruir SQLite.
+POST /api/politica/actualizar: actualizar radar de noticias.
+POST /api/atlas/reconstruir: regenerar snapshot para la interfaz.
+
+
+12. ATLAS Y PESTAÑA NUEVA
+
+El Atlas se carga desde archivos JS de datos persistentes, por lo que abrir la interfaz no vuelve a procesar PDFs. Las vistas existentes muestran panorama, historia, series, temas, anomalías, predicciones, método y operación.
+
+La pestaña “Extracción de texto” incorporada tiene cuatro subpestañas:
+- Resumen: cifras del corpus, cobertura del léxico y tabla anual de tono.
+- TF-IDF: términos y n-gramas con peso medio, filtro de búsqueda y descarga CSV.
+- Frecuencia: tokens ordenados por apariciones, filtro y descarga CSV.
+- Tono / sentimiento: resultados por documento, ejemplos positivos y negativos y conteos de clases.
+
+El código JavaScript escapa texto antes de insertarlo en HTML para reducir riesgo de contenido interpretado como markup. Las tablas se renderizan a partir del snapshot. El filtro actúa sobre las filas visibles; los botones de descarga producen CSV del resultado precalculado.
+
+
+13. PRUEBAS Y REPRODUCIBILIDAD
+
+Las pruebas Node verifican contratos de archivos, rutas de API, snapshot, controles de carga, elecciones, scraper y fichas. Las pruebas de navegador requieren Playwright instalado y navegador disponible. El pipeline R debe ejecutarse en un entorno con paquetes requeridos; las pruebas estáticas no sustituyen la ejecución de R ni el test funcional de servidor/API.
+
+Para regenerar resultados de minería de texto:
+1. Asegurarse de que el corpus esté en data_raw y que los archivos estructurados estén en sus rutas.
+2. Ejecutar el paso 01 para crear o actualizar docs.rds y oraciones.rds.
+3. Ejecutar los pasos 02–07 según el análisis que se necesite.
+4. Ejecutar el paso 08 (Minería de texto) para actualizar TF-IDF, frecuencia, tono y snapshot app/data/mineria-texto-data.js.
+5. Recargar la interfaz y abrir “Extracción de texto”.
+
+
+14. RESULTADOS DE LA BASE ACTUAL Y LIMITACIONES
+
+La base SQLite que se usó para preparar el snapshot de esta pestaña contiene 8 documentos y 10.187 oraciones, con años asociados desde 1809 hasta 2028. TF-IDF produjo un vocabulario de 6.441 términos/expresiones después de los filtros. Estas cifras describen el archivo SQLite de esta edición, no el total histórico de fuentes posibles ni la cobertura definitiva del país.
+
+Con el léxico de tono reproducido sobre los stems almacenados, 1.862 oraciones (18,28%) contienen al menos una coincidencia; 8.325 oraciones (81,72%) no tienen coincidencia con el diccionario. Entre las oraciones con coincidencia: 1.136 se clasifican con score positivo, 632 negativo y 94 balanceado con coincidencias. “Sin evidencia léxica” no debe interpretarse como neutralidad.
+
+Los términos más frecuentes del snapshot incluyen: bolivia, salud, social, nacional, anos, desarrollo, paz, gobierno, politica y comunicacion. Los primeros términos de TF-IDF incluyen bolivi, social, polit, pais, public, desarroll, paz, bolivian, part y nuev. Se muestran como stems; por tanto, su apariencia truncada es parte del stemming.
+
+Los conteos de tono fueron aproximados en el entorno de edición a partir de stems persistidos y un stemmer Snowball en Python, porque R no está disponible en ese entorno. Puede haber diferencias pequeñas respecto de SnowballC de R. El paso 08 de R regenerará la tabla usando el léxico original y quanteda; puede haber pequeñas diferencias de stemming/ponderación entre motores. La versión snapshot actual es una vista de exploración reproducible, pero no una validación de ejecución de R.
+
+Limitaciones principales:
+- Ocho documentos no representan una cobertura suficiente y uniforme de la historia boliviana.
+- Un documento muy largo puede dominar frecuencias, TF-IDF y conteos.
+- La detección de año puede asociar una oración al año del documento si no detecta un año explícito.
+- La tokenización, limpieza OCR y stemming pueden alterar nombres propios, siglas o expresiones.
+- Los seis ejes temáticos usan reglas de vocabulario, no un modelo semántico.
+- El tono se basa en un léxico pequeño y no entiende sarcasmo, contexto, autoría, citas ni usos ambiguos.
+- TF-IDF destaca términos distintivos estadísticamente; no es relevancia política.
+- Anomalías identifican perfiles raros según los datos y transformaciones disponibles; no demuestran eventos ni causalidad.
+- Las predicciones se condicionan a supuestos; sin serie electoral verificada se omiten.
+- Las alianzas, cambios de partido, denominadores y cobertura electoral histórica requieren armonización antes de modelar.
+
+15. CÓMO USAR LOS RESULTADOS EN UN TRABAJO ACADÉMICO
+
+Una secuencia recomendable de análisis es:
+A) Describir corpus: número de documentos, fuentes, años, tamaño y calidad de extracción.
+B) Analizar frecuencia: identificar vocabulario recurrente y revisar qué documentos lo aportan.
+C) Analizar TF-IDF: encontrar términos y expresiones distintivas; inspeccionar las oraciones originales.
+D) Analizar tono: reportar cobertura del léxico y conteos; no tratar oraciones sin coincidencia como neutrales.
+E) Analizar temas: comparar ejes temáticos y pesos factuales, revisar muestras y fuentes.
+F) Construir panel anual: examinar tendencias con cobertura textual visible y distinguir ausencia de fuente de valor cero.
+G) Contrastar con cronología y fuentes oficiales: validar las señales, no asumir que una anomalía estadística es un acontecimiento.
+H) Solo después, aplicar inferencia o predicción y describir limitaciones, validación temporal y sensibilidad.
+
+
+16. CÓDIGO RELEVANTE Y MAPA DE RESPONSABILIDADES
+
+Para extracción y limpieza, leer R/01_ingesta_preprocesamiento.R.
+Para vocabulario, tono y pesos, leer R/02_extraccion_gestiones_pesos.R.
+Para métricas electorales y panel anual, leer R/03_series_tiempo_partidos.R.
+Para evaluación temporal de ganadores, leer R/04_ganadores_esperados_vs_reales.R.
+Para detección de anomalías, leer R/05_anomalias_gmm_lof.R.
+Para simulación y escenarios, leer R/06_predicciones.R.
+Para API, leer R/07_api.R.
+Para SQLite, exportación y diccionario, leer R/08_dataset_formal.R.
+Para la nueva minería textual, leer R/09_mineria_textual.R.
+Para navegación y vistas, leer app/index.html, app/js/vistas.js y app/js/mineria-texto.js.
+
+
+FIN DEL INFORME
+

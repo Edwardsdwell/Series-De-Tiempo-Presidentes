@@ -1,0 +1,12 @@
+doc_id,oraciones,con_lexico,sin_lexico,positivas,negativas,balanceadas_con_hits,tono_medio,titulo,archivo,anio_documento
+D01993475f304dd71,277,47,230,5,42,0,-0.42730496453900707,Informe_series_tiempo_presidentes_Bolivia_1825_1925,Informe_series_tiempo_presidentes_Bolivia_1825_1925.docx,1825
+D2fd24d00cc3ed840,985,427,558,67,339,21,-0.3524590163934426,cronologia_conflictos_1825_2026,cronologia_conflictos_1825_2026.txt,1825
+D647303e7c2df8b41,52,27,25,2,23,2,-0.5023809523809524,Presidentes_Bolivia_1825-1880_dataset_detallado,Presidentes_Bolivia_1825-1880_dataset_detallado.json,1825
+D6a8f13002501fe24,1,1,0,0,1,0,-0.8123076923076923,bolivia,bolivia.docx,1951
+D6eafa9bdf527a9e9,558,171,387,66,95,10,-0.10055694792536897,"Informe Presidentes de Bolivia, 1825#U20132026","Informe Presidentes de Bolivia, 1825#U20132026.docx",1825
+D87968cae11706a40,2892,339,2553,212,116,11,0.14773844641101277,Flori#U00e1n Giebel - Lecciones de historia de Bolivia_text,Flori#U00e1n Giebel - Lecciones de historia de Bolivia_text.pdf,1940
+D9f14a5ab1a819494,279,81,198,19,59,3,-0.2625514403292181,Informe_series_tiempo_presidentes_Bolivia_1925_2026,Informe_series_tiempo_presidentes_Bolivia_1925_2026.docx,1925
+Dc1ab3479697f4afe,68,15,53,0,15,0,-0.5422222222222223,Investigacion_Gobiernos_Bolivia_1825-1880,Investigacion_Gobiernos_Bolivia_1825-1880.docx,1825
+De0c3366ff4470b87,8846,1500,7346,1039,381,80,0.22874444444444444,Bolivia_Siglo_XXI,Bolivia_Siglo_XXI.pdf,2021
+De2d346a803b92918,106,18,88,3,15,0,-0.4009259259259259,Informe_complementario_datos_historicos_Bolivia(1),Informe_complementario_datos_historicos_Bolivia(1).docx,1825
+De753d2addc77e37b,549,240,309,35,194,11,-0.3653472222222222,cronologia_conflictos_bolivia_1825_2026,cronologia_conflictos_bolivia_1825_2026.txt,1825
